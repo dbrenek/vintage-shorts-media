@@ -4,7 +4,11 @@ Usage: python3 tools/render.py <spec.json> <source_video> <out.mp4>
 
 Spec keys: name, page ("soccer" or "hockey"), kicker, title, hook [start,end],
 pieces [[start,end],...], lines [[start,end,"English caption"],...], credit.
-Style (colours, badge, follow line) comes from STYLES[page].
+Layout: clip centred full-width over a blurred copy of itself, thin black bars,
+Page badge top-left, English subtitles under the clip (no title card, no on-video
+credit; the licence credit goes in the Facebook caption). kicker/title/credit stay in
+the spec for the queue caption but are not drawn. Optional spec key crop
+("w:h:x:y") trims pillarbox/edges from the source before scaling.
 """
 import json, os, re, subprocess, sys
 
@@ -93,6 +97,9 @@ def render(spec, src, out):
             if merged and ev[0] < merged[-1][1]:
                 merged[-1] = (merged[-1][0], ev[0], merged[-1][2])
             merged.append(ev)
+    vh = 810                      # 4:3 source scaled to full width
+    vy = (H - vh) // 2            # centred band, as in the house reference reel
+    cap_y = vy + vh + 60
     ass = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -102,18 +109,10 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Kicker,Oswald Bold Static,40,{acc},{acc},&H00000000,&H00000000,0,0,0,0,100,100,5,0,1,0,0,8,60,60,92,1
-Style: Title,Alfa Slab One,82,{ink},{ink},&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,8,60,60,150,1
-Style: Cap,Oswald Bold Static,70,{ink},{ink},&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,70,70,1335,1
-Style: Credit,Oswald Medium Static,26,{bgr(st['ink'], '40')},{bgr(st['ink'], '40')},&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,8,60,60,1293,1
-Style: Follow,Oswald Bold Static,34,{acc},{acc},&H00000000,&H00000000,0,0,0,0,100,100,4,0,1,0,0,8,60,60,1585,1
+Style: Cap,Oswald Bold Static,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,8,70,70,{cap_y},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,{ts(0)},{ts(total)},Kicker,,0,0,0,,{spec['kicker']}
-Dialogue: 0,{ts(0)},{ts(total)},Title,,0,0,0,,{{\\an5\\pos(540,292)}}{spec['title']}
-Dialogue: 0,{ts(0)},{ts(total)},Credit,,0,0,0,,{spec['credit']}
-Dialogue: 0,{ts(0)},{ts(total)},Follow,,0,0,0,,{st['follow']}
 """
     for s, e, c in merged:
         ass += f"Dialogue: 1,{ts(s)},{ts(e)},Cap,,0,0,0,,{c}\n"
@@ -123,19 +122,19 @@ Dialogue: 0,{ts(0)},{ts(total)},Follow,,0,0,0,,{st['follow']}
     for i, (a, b) in enumerate(segs):
         d = b - a
         inp += ["-ss", f"{a:.3f}", "-t", f"{d:.3f}", "-i", src]
-        fc.append(f"[{i}:v]setpts=PTS-STARTPTS,fps=25,scale=1080:810:flags=lanczos,setsar=1[v{i}]")
+        crop = f"crop={spec['crop']}," if spec.get("crop") else ""
+        fc.append(f"[{i}:v]setpts=PTS-STARTPTS,{crop}fps=25,scale={W}:{vh}:flags=lanczos,setsar=1[v{i}]")
         fc.append(f"[{i}:a]asetpts=PTS-STARTPTS,aresample=48000,afade=t=in:d=0.06,afade=t=out:st={d-0.08:.3f}:d=0.08[a{i}]")
     n = len(segs)
     fc.append("".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[vc][ac]")
-    fc.append(f"color=c=0x{st['bg']}:s={W}x{H}:r=25:d={total:.3f}[bg]")
-    fc.append(f"[bg][vc]overlay=0:{VID_Y}:shortest=1,"
-              f"drawbox=x=0:y={VID_Y-8}:w={W}:h=8:color=0x{st['ink']}:t=fill,"
-              f"drawbox=x=0:y={VID_Y+VID_H}:w={W}:h=8:color=0x{st['ink']}:t=fill,"
-              f"drawbox=x=0:y=1856:w={W}:h=22:color=0x{st['ink']}:t=fill,"
-              f"drawbox=x=0:y=1878:w={W}:h=42:color=0x{st['accent']}:t=fill,"
-              f"drawbox=x=0:y=0:w={W}:h=30:color=0x{st['accent']}:t=fill[b1]")
-    fc.append(f"[{n}:v]scale=176:176,format=rgba,colorchannelmixer=aa=0.93[wm]")
-    fc.append(f"[b1][wm]overlay={W-176-22}:{VID_Y+22}[b2]")
+    fc.append("[vc]split[fg][bgsrc]")
+    # Blurred, zoomed copy of the same footage fills the frame behind the clip.
+    fc.append(f"[bgsrc]scale=-2:{H},crop={W}:{H},gblur=sigma=42,eq=brightness=-0.05:saturation=0.9[bg]")
+    fc.append(f"[bg][fg]overlay=0:{vy}:shortest=1,"
+              f"drawbox=x=0:y={vy-22}:w={W}:h=22:color=black:t=fill,"
+              f"drawbox=x=0:y={vy+vh}:w={W}:h=28:color=black:t=fill[b1]")
+    fc.append(f"[{n}:v]scale=204:204,format=rgba[wm]")
+    fc.append(f"[b1][wm]overlay=41:151[b2]")
     fc.append(f"[b2]subtitles={ap}:fontsdir={FONTS},scale=720:1280:flags=lanczos,format=yuv420p[v]")
     fc.append("[ac]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")
     cmd = ["ffmpeg", "-v", "error", "-y", *inp, "-i", st["badge"], "-filter_complex", ";".join(fc),

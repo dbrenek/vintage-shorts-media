@@ -71,7 +71,11 @@ Keep at least 15 unposted items per page; make at most 8 shorts per run. For eac
    - `credit`: CC BY-SA → `Footage: Polygoon-Profilti / Beeld en Geluid · CC BY-SA 4.0`;
      Public Domain Mark → `Footage: Polygoon / Beeld en Geluid · Public Domain`
      (use the real archive name for other providers).
+   - `crop` (optional): `w:h:x:y` to trim pillarbox/black edges from the source (Romanian ANF 1280x720
+     files: `944:704:168:8`; Polygoon 720x576: `696:576:12:0`).
 5. `python3 tools/render.py <spec> <source> <page>/videos/<name>.mp4`; check one frame.
+   House look (set by Drew): clip centred full-width over a blurred copy of itself, thin black bars,
+   Page badge top-left, white English subtitles under the clip. No title card or on-video credit.
 6. Append a queue item with a Facebook caption in house style: a hook line with 1–3 emoji,
    1–2 sentences of story, a question for older viewers, 5–6 hashtags (soccer always
    `#WhenFootballWasFootball`, hockey always `#TheBarnTapes`), then the credit line:

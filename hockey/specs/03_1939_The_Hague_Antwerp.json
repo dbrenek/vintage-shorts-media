@@ -1,7 +1,7 @@
 {
  "name": "03_1939_The_Hague_Antwerp",
  "page": "hockey",
- "kicker": "1939 · THE HAGUE VS ANTWERP",
+ "kicker": "1939 · THE HAGUE 9–1 ANTWERP",
  "title": "1939: THE HAGUE VS ANTWERP, AND A PILE-UP",
  "hook": [
   25.0,
@@ -17,7 +17,7 @@
   [
    2.0,
    7.0,
-   "The Hague take on Antwerp on indoor ice."
+   "The Hague: ice hockey match, The Hague vs Antwerp, 9–1."
   ],
   [
    25.0,
@@ -31,5 +31,6 @@
   ]
  ],
  "src_url": "https://www.openbeelden.nl/files/11/93/1206173.1193216.WEEKNUMMER391-HRE0000D8B6_3106000_3166000.mp4",
- "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain"
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
 }
