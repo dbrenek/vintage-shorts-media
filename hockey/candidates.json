@@ -1,5 +1,5 @@
 {
- "note": "Openly licensed ICE hockey newsreels (field hockey excluded). Very few exist; builder should search for more (Europeana query: ijshockey/ice hockey/Eishockey/hokej, reusability=open, TYPE:VIDEO).",
+ "note": "Openly licensed ICE hockey newsreels (field hockey excluded). Very few exist; builder should search for more (Europeana query: ijshockey/ice hockey/Eishockey/hokej, reusability=open, TYPE:VIDEO). Also searched Internet Archive (US public domain: Library of Congress, National Archives/FedFlix, Ford Film Collection). Never use YouTube rips or NHL/broadcast footage.",
  "items": [
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_50880",
@@ -170,6 +170,54 @@
    "provider": "Austrian Film Museum",
    "status": "rejected",
    "reason": "Europeana has no downloadable video file (only filmmuseum.at viewer)"
+  },
+  {
+   "europeana_id": null,
+   "source": "archive.org/loc-film-00694223-hockey-match-on-the-ice",
+   "title": "09_1898_Edison_Hockey_Match",
+   "date": "1898",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "video_url": null,
+   "page_url": "https://www.loc.gov/item/00694223/",
+   "description": "Footage: \"Hockey Match on the Ice\" (Thomas A. Edison, Inc., 1898), Library of Congress, public domain.",
+   "provider": "Internet Archive mirror",
+   "status": "used"
+  },
+  {
+   "europeana_id": null,
+   "source": "archive.org/fc-fc-3907",
+   "title": "12_1938_Ford_Backyard_Rink",
+   "date": "1938",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "video_url": null,
+   "page_url": "https://archive.org/details/fc-fc-3907",
+   "description": "Footage: Ford Motor Company Film Collection, U.S. National Archives (FC-FC-3907), public domain.",
+   "provider": "Internet Archive mirror",
+   "status": "used"
+  },
+  {
+   "europeana_id": null,
+   "source": "archive.org/111-m-583",
+   "title": "10_1926_Fort_Brady_Army_Hockey",
+   "date": "1926",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "video_url": null,
+   "page_url": "https://catalog.archives.gov/id/35686",
+   "description": "Footage: U.S. Army Signal Corps, U.S. National Archives (111-M-583), public domain.",
+   "provider": "Internet Archive mirror",
+   "status": "used"
+  },
+  {
+   "europeana_id": null,
+   "source": "archive.org/33-159",
+   "title": "11_1923_King_Snow_Winter_Carnival",
+   "date": "1923",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "video_url": null,
+   "page_url": "https://catalog.archives.gov/id/7137",
+   "description": "Footage: \"King Snow Holds Court\", U.S. Department of Agriculture Forest Service, U.S. National Archives (33.159), public domain.",
+   "provider": "Internet Archive mirror",
+   "status": "used"
   }
  ]
 }

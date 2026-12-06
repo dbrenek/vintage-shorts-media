@@ -1,0 +1,47 @@
+{
+ "name": "12_1938_Ford_Backyard_Rink",
+ "page": "hockey",
+ "kicker": "1938 · FORD MOTOR COMPANY FILM",
+ "title": "FORD FILMED THIS BACKYARD HOCKEY IN 1938",
+ "hook": [
+  324.8,
+  328.5
+ ],
+ "pieces": [
+  [
+   321.0,
+   331.3
+  ],
+  [
+   331.5,
+   338.5
+  ],
+  [
+   353.0,
+   358.5
+  ],
+  [
+   373.5,
+   397.6
+  ]
+ ],
+ "lines": [
+  [
+   321.0,
+   325.0,
+   "Winter 1938: hockey on the home rink of Ford executive Harry Bennett."
+  ],
+  [
+   331.5,
+   336.0,
+   "Lacing up by the rink."
+  ],
+  [
+   373.5,
+   378.0,
+   "Then a proper game breaks out."
+  ]
+ ],
+ "src_url": "https://archive.org/download/fc-fc-3907/fc-fc-3907.mp4",
+ "credit": "Footage: public domain"
+}

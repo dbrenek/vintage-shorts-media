@@ -1,0 +1,57 @@
+{
+ "name": "10_1926_Fort_Brady_Army_Hockey",
+ "page": "hockey",
+ "kicker": "1926 · FORT BRADY, MICHIGAN",
+ "title": "THE US ARMY PLAYED HOCKEY HERE IN 1926",
+ "hook": [
+  424.0,
+  428.5
+ ],
+ "pieces": [
+  [
+   406.5,
+   411.4
+  ],
+  [
+   413.5,
+   415.5
+  ],
+  [
+   418.0,
+   433.0
+  ],
+  [
+   434.0,
+   436.5
+  ],
+  [
+   445.0,
+   455.0
+  ]
+ ],
+ "lines": [
+  [
+   406.5,
+   411.4,
+   "Winter sports at Fort Brady, Sault Ste. Marie, Michigan, January 1926."
+  ],
+  [
+   413.5,
+   415.5,
+   "Hockey game: the Post Guard against a local team from Sault Ste. Marie."
+  ],
+  [
+   434.0,
+   436.5,
+   "An exhibition of back skating by Mr. J. W. Troyer, 51 years old."
+  ],
+  [
+   445.0,
+   450.0,
+   "He once held the world record as champion backward skater."
+  ]
+ ],
+ "src_url": "https://archive.org/download/111-m-583/111-m-583.mp4",
+ "credit": "Footage: public domain",
+ "crop": "iw*0.94:ih*0.94"
+}
