@@ -53,6 +53,10 @@ Keep at least 15 unposted items per page; make at most 8 shorts per run. For eac
    (`https://api.europeana.eu/record/v2/search.json`, `wskey=api2demo`, `qf=TYPE:VIDEO`,
    `reusability=open`, Dutch/English/German/Czech keywords) and append new ones. Only use
    Public Domain Mark, CC0, CC BY or CC BY-SA material.
+   Hockey also: Internet Archive advancedsearch (`archive.org/advancedsearch.php`) for US public-domain
+   films only: Library of Congress items marked public domain, U.S. National Archives / FedFlix
+   (federal works, Ford Film Collection). Skip uploads where the uploader may not own the rights,
+   cartoons, feature films, TV broadcasts, VHS rips and anything NHL. Never YouTube.
 2. Download with curl. Make a timestamped contact sheet (ffmpeg `fps=1/2,tile`) and look at it.
 3. `python3 tools/transcribe.py <video> work/<name>.json nl`. Silent film: no transcript; write
    short factual captions describing what is on screen.
