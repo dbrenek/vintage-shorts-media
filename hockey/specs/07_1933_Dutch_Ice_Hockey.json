@@ -1,0 +1,40 @@
+{
+ "name": "07_1933_Dutch_Ice_Hockey",
+ "page": "hockey",
+ "kicker": "1933 · NETHERLANDS",
+ "title": "HOW DUTCH ICE HOCKEY LOOKED IN 1933",
+ "hook": [
+  37.5,
+  41.5
+ ],
+ "pieces": [
+  [
+   0.3,
+   74.9
+  ]
+ ],
+ "lines": [
+  [
+   0.3,
+   5.8,
+   "The teams line up for the camera, 1933."
+  ],
+  [
+   6.0,
+   7.5,
+   "The referee blows his whistle."
+  ],
+  [
+   18.0,
+   21.5,
+   "Goalmouth action around the little box goal."
+  ],
+  [
+   44.0,
+   48.0,
+   "Spectators line the boards."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/12/40/1243791.1240635.WEEKNUMMER335-HRE0001C2BF_811480_886720.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain"
+}

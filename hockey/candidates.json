@@ -10,7 +10,8 @@
    "page_url": "https://www.openbeelden.nl/media/50880",
    "description": "Newsreels in which Dutch subjects of a certain week are presented.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "rejected",
+   "reason": "duplicate of the 1933 week-50 item (same reel, longer with a blank tail)"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1249432",
@@ -21,7 +22,7 @@
    "page_url": "https://www.openbeelden.nl/media/1249432",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 7 uit 1935.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1195406",
@@ -32,7 +33,7 @@
    "page_url": "https://www.openbeelden.nl/media/1195406",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 13 uit 1946.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1196171",
@@ -43,7 +44,7 @@
    "page_url": "https://www.openbeelden.nl/media/1196171",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 7 uit 1938.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1247189",
@@ -54,7 +55,7 @@
    "page_url": "https://www.openbeelden.nl/media/1247189",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 48 uit 1934.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1193212",
@@ -65,7 +66,7 @@
    "page_url": "https://www.openbeelden.nl/media/1193212",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 10 uit 1939.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1194643",
@@ -76,7 +77,7 @@
    "page_url": "https://www.openbeelden.nl/media/1194643",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 49 uit 1946.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1240631",
@@ -87,7 +88,7 @@
    "page_url": "https://www.openbeelden.nl/media/1240631",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 50 uit 1933.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1240045",
@@ -98,7 +99,7 @@
    "page_url": "https://www.openbeelden.nl/media/1240045",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 5 uit 1933.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1192778",
@@ -109,7 +110,66 @@
    "page_url": "https://www.openbeelden.nl/media/1192778",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 6 uit 1939.",
    "provider": "Netherlands Institute for Sound & Vision",
+   "status": "rejected",
+   "reason": "played on grass: field hockey, not ice hockey"
+  },
+  {
+   "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_49324",
+   "title": "The first ice: 1925 at the Baarn ice club",
+   "date": "1925",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "video_url": "https://www.openbeelden.nl/files/49/49335.49323.WEEKNUMMER253-HRE00015701.ogv",
+   "page_url": "https://www.openbeelden.nl/media/49324",
+   "description": "Skating at Baarn ice club, including about 23 s of hockey playing.",
+   "provider": "Netherlands Institute for Sound & Vision",
    "status": "unused"
+  },
+  {
+   "europeana_id": "/931/Culturalia_44ff4dd5_cbf7_4675_8e16_e8c8f862ab28",
+   "title": "Actualitatea în imagini 13/ 1959. f.De peste hotare",
+   "date": "1959",
+   "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+   "video_url": "https://resource.culturalia.ro/public/2000/01/01/_B-ANF/2020/martie/resurse_video_tabel/AI-13-1959-De%20peste%20hotare.mov",
+   "page_url": "https://culturalia.ro/entities/44ff4dd5-cbf7-4675-8e16-e8c8f862ab28/view",
+   "description": "Foreign news roundup; matched an ice hockey search, check for an ice hockey segment.",
+   "provider": "Romanian National Film Archive",
+   "status": "unused"
+  },
+  {
+   "europeana_id": "/08621/13530712747471353071274747",
+   "title": "Österreich in Bild und Ton 1B/35: Eishockey-Match Ungarn : Österreich",
+   "date": "1935",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "video_url": null,
+   "page_url": null,
+   "description": "Austrian Film Museum newsreel with an ice hockey item.",
+   "provider": "Austrian Film Museum",
+   "status": "rejected",
+   "reason": "Europeana has no downloadable video file (only filmmuseum.at viewer)"
+  },
+  {
+   "europeana_id": "/08621/13887500027681388750002768",
+   "title": "Österreich in Bild und Ton 4A/37: Ein erbitterter Eishockeykampf",
+   "date": "1937",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "video_url": null,
+   "page_url": null,
+   "description": "Austrian Film Museum newsreel with an ice hockey item.",
+   "provider": "Austrian Film Museum",
+   "status": "rejected",
+   "reason": "Europeana has no downloadable video file (only filmmuseum.at viewer)"
+  },
+  {
+   "europeana_id": "/08621/13766472089461376647208946",
+   "title": "Österreich in Bild und Ton 52b/35: Ein stürmisches Eishockeymatch",
+   "date": "1935",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "video_url": null,
+   "page_url": null,
+   "description": "Austrian Film Museum newsreel with an ice hockey item.",
+   "provider": "Austrian Film Museum",
+   "status": "rejected",
+   "reason": "Europeana has no downloadable video file (only filmmuseum.at viewer)"
   }
  ]
 }
