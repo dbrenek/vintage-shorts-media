@@ -5,9 +5,9 @@ Usage: python3 tools/render.py <spec.json> <source_video> <out.mp4>
 Spec keys: name, page ("soccer" or "hockey"), kicker, title, hook [start,end],
 pieces [[start,end],...], lines [[start,end,"English caption"],...], credit.
 Layout: clip centred full-width over a blurred copy of itself, thin black bars,
-Page badge top-left, English subtitles under the clip (no title card, no on-video
-credit; the licence credit goes in the Facebook caption). kicker/title/credit stay in
-the spec for the queue caption but are not drawn. Optional spec key crop
+Page badge top-left, the spec title in white above the clip, English subtitles under
+the clip (no on-video credit; the licence credit goes in the Facebook caption).
+kicker/credit stay in the spec but are not drawn. Optional spec key crop
 ("w:h:x:y") trims pillarbox/edges from the source before scaling.
 """
 import json, os, re, subprocess, sys
@@ -109,10 +109,12 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Alfa Slab One,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,1,0,1,5,3,2,60,60,0,1
 Style: Cap,Oswald Bold Static,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,8,70,70,{cap_y},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,{ts(0)},{ts(total)},Title,,0,0,0,,{{\\an2\\pos(540,{vy - 52})}}{spec['title']}
 """
     for s, e, c in merged:
         ass += f"Dialogue: 1,{ts(s)},{ts(e)},Cap,,0,0,0,,{c}\n"
