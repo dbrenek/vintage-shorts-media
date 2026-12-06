@@ -1,0 +1,40 @@
+{
+ "name": "06_1934_Amsterdam_The_Hague",
+ "page": "hockey",
+ "kicker": "1934 · AMSTERDAM VS THE HAGUE",
+ "title": "AMSTERDAM VS THE HAGUE, 1934 STYLE",
+ "hook": [
+  51.0,
+  55.4
+ ],
+ "pieces": [
+  [
+   2.0,
+   55.4
+  ]
+ ],
+ "lines": [
+  [
+   2.0,
+   7.0,
+   "Amsterdam against The Hague, 1934."
+  ],
+  [
+   9.5,
+   13.0,
+   "The goalkeeper guards a simple box net."
+  ],
+  [
+   36.5,
+   38.0,
+   "A player goes down."
+  ],
+  [
+   51.0,
+   55.4,
+   "A pile-up in front of the goal."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/12/47/1256377.1247193.WEEKNUMMER344-HRE00016CDD_2672000_2727960.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain"
+}
