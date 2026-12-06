@@ -25,9 +25,9 @@ STYLES = {
         "badge": os.path.join(ROOT, "soccer", "badge.png"),
         "follow": "★ FOLLOW FOR MORE CLASSIC FOOTBALL ★",
     },
-    # Hockey style is filled in once The Barn Tapes logo is in hockey/badge.png.
+    # The Barn Tapes brand colours (from the profile photo design).
     "hockey": {
-        "bg": "EDE6D6", "ink": "1C1C1C", "accent": "A3201C",
+        "bg": "EFE6D2", "ink": "1C2A3A", "accent": "B2272D",
         "badge": os.path.join(ROOT, "hockey", "badge.png"),
         "follow": "★ FOLLOW FOR MORE CLASSIC HOCKEY ★",
     },
