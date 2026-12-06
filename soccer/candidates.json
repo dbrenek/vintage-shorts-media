@@ -98,7 +98,7 @@
    "page_url": "https://www.openbeelden.nl/media/617543",
    "description": "Football match in Overloon with converted cars, a football with a diameter of one meter, flagpoles as goal posts and a referee on a motorbike.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_81270",
@@ -835,7 +835,8 @@
    "page_url": "https://www.openbeelden.nl/media/625890",
    "description": "Newsreels in which Dutch subjects of a certain week are presented.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "rejected",
+   "reason": "not football (horse tightrope)"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1251512",
@@ -1396,7 +1397,8 @@
    "page_url": "https://www.openbeelden.nl/media/620654",
    "description": "900th anniversary of Winsum, with a national competition hippique, including a pommel group from Enno Ludwigs Groden. Later, PSV wins the football match against Ajax with 5-3. PSV player Trevor Ford from Great Britain scored three goals. Furthermore div. city shots, a.o. a horse and carriage.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "rejected",
+   "reason": "only ~12 s of dark football footage; mostly horse show"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_52883",
@@ -1671,7 +1673,7 @@
    "page_url": "https://culturalia.ro/entities/27d76218-0af2-4e86-ac2d-37bcd829485f/view",
    "description": "Duminică 19 aprilie au loc meciurile de fotbal pentru juniori dintre România – URSS (scor final 1-1) și Rapid - Universitatea Craiova (scor final 1-0).",
    "provider": "Romanian National Film Archive",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/931/Culturalia_62c40b1b_fc1b_4af0_9695_b1aaa0c91f7a",
@@ -1693,7 +1695,7 @@
    "page_url": "https://culturalia.ro/entities/8ff5c84f-b03f-46f8-8bc8-38e901646fab/view",
    "description": "A III-a ediție a expoziției internaționale de tehnică audio-vizuală care are loc în Cehoslovacia; În Anglia este introdus sistemul metric; Imagini dintr-un parc zoologic cu animale dresate; Renumitul jucător de fotbal Pele la Paris. Imagini dintr-un meci",
    "provider": "Romanian National Film Archive",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/931/Culturalia_688b966e_2ccd_4194_95d9_8a157935e311",
@@ -1704,7 +1706,7 @@
    "page_url": "https://culturalia.ro/entities/688b966e-2ccd-4194-95d9-8a157935e311/view",
    "description": "Meciul de fotbal RPR - Maroc (scor final 4-0); În apropierea Romei, pe un lac, se desfășoară al XII-lea campionat de schi pe apă.",
    "provider": "Romanian National Film Archive",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/931/Culturalia_2d1cc1db_6fef_46a5_b10b_b0aed508ac8e",
@@ -1715,7 +1717,7 @@
    "page_url": "https://culturalia.ro/entities/2d1cc1db-6fef-46a5-b10b-b0aed508ac8e/view",
    "description": "Imagini de la competiția de schi desfășurată pe Valea lui Carp; Campionatul internațional de rugbi; Meciul de fotbal UTA Arad - Rapid București, scor final 1-1.",
    "provider": "Romanian National Film Archive",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/931/Culturalia_55d1bffd_c634_4cba_b134_6b00b79ee92c",
@@ -1737,7 +1739,7 @@
    "page_url": "https://culturalia.ro/entities/9de52b00-0dff-4e85-a635-ada1745836ef/view",
    "description": "Deschiderea sezonului de trap are loc pe hipodromul din Ploiești. Imagini din competiție; Pe stadionul 23 August are loc un meci de fotbal dintre echipele Steaua și Dinamo. În tribună poate fi văzut Horia Căciulescu.",
    "provider": "Romanian National Film Archive",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/931/Culturalia_72e2a016_995f_4fa6_9d89_40549001a5cb",
@@ -1759,7 +1761,8 @@
    "page_url": "https://culturalia.ro/entities/b261dd84-d38a-4f9e-90e7-be414b6bc8a5/view",
    "description": "Organizația ONU primește delegația Chinei; Imagini de la vizita lui Leonid Brejnev în Franța; Împăratul Hirohito al Japoniei părăsește China pentru un turneu în Europa; Imagini cu Indira Gandhi; La München și în împrejurimile orașului au loc pregătiri pentru Jocurile Olimpice; Meci de fotbal între e",
    "provider": "Romanian National Film Archive",
-   "status": "unused"
+   "status": "rejected",
+   "reason": "not football (foreign news items)"
   },
   {
    "europeana_id": "/931/Culturalia_d9b83723_5dcb_4d6d_86ae_a17c4f03c230",
@@ -1781,7 +1784,8 @@
    "page_url": "https://culturalia.ro/entities/b90218d0-5e2b-41aa-b35d-7b8a4d0e9fc2/view",
    "description": "Imagini cu primul vițel născut în 1964 la CAP Recaș, regiunea Banat; La întreprinderea de construcții și montaj depozite din București este produs mobilier din materiale plastice pentru magazine, cofetării și biblioteci; Imagini cu șahistul Florin Gheorgh",
    "provider": "Romanian National Film Archive",
-   "status": "unused"
+   "status": "rejected",
+   "reason": "not football (farm/furniture/chess reportage)"
   },
   {
    "europeana_id": "/931/Culturalia_1e498ed4_22e3_4b31_973d_a45eaac47258",
@@ -1792,7 +1796,7 @@
    "page_url": "https://culturalia.ro/entities/1e498ed4-22e3-4b31-973d-a45eaac47258/view",
    "description": "Imagini de la meciul de box București – Berlin, desfășurat în Sala Floreasca; Imagini cu Pele, surprins într-un meci disputat la Paris.",
    "provider": "Romanian National Film Archive",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/931/Culturalia_5022376b_6e8b_4481_9a7c_d8d8159e6034",
@@ -1825,7 +1829,7 @@
    "page_url": "https://culturalia.ro/entities/00283fe0-6e34-41d5-a245-67ce1156718b/view",
    "description": "Prin Loto Pronosport, ONT obține excursii în țară și în străinătate. Gheorghe Gurliv directorul loteriei acordă un interviu; Secvențe cu marele fotbalist Pelé care va participa la campionatul mondial din Mexic. Imagini de la înscrierea golului 1000 realizat de fotbalist; În Japonia are loc Expoziția",
    "provider": "Romanian National Film Archive",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/931/Culturalia_9cc95a3c_6144_4366_8f76_22d9ca8794c4",
@@ -1836,7 +1840,8 @@
    "page_url": "https://culturalia.ro/entities/9cc95a3c-6144-4366-8f76-22d9ca8794c4/view",
    "description": "Într-un oraș RP Chineză sunt construite 260 de fabrici; La Leipzig, 9000 de expozanți participă la un târg de mostre; Expoziție de fotografii ale unor elemente minerale, vegetale și animale la Paris; Lei britanici sunt pregătiți pentru repatriere în Afric",
    "provider": "Romanian National Film Archive",
-   "status": "unused"
+   "status": "rejected",
+   "reason": "not football (foreign news items)"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_86219",
