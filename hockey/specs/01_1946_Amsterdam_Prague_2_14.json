@@ -1,0 +1,50 @@
+{
+ "name": "01_1946_Amsterdam_Prague_2_14",
+ "page": "hockey",
+ "kicker": "1946 · AMSTERDAM 2–14 PRAGUE",
+ "title": "AMSTERDAM ADDED TWO CANADIANS. THEY LOST 14–2",
+ "hook": [
+  61.0,
+  65.0
+ ],
+ "pieces": [
+  [
+   1.5,
+   70.5
+  ]
+ ],
+ "lines": [
+  [
+   1.5,
+   6.3,
+   "Winter hasn't really arrived yet, but winter sport already has."
+  ],
+  [
+   6.3,
+   9.9,
+   "There have even been international matches already."
+  ],
+  [
+   9.9,
+   13.2,
+   "Here we are in the Apollo Hall in Amsterdam, for an ice hockey match"
+  ],
+  [
+   13.2,
+   17.5,
+   "between Amsterdam, strengthened by two Canadian players, and Prague."
+  ],
+  [
+   17.5,
+   23.6,
+   "This time the Canadians' help is no use: by double figures, 14–2,"
+  ],
+  [
+   23.6,
+   26.9,
+   "the Amsterdammers, in dark shirts, go down without glory."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/11/94/1203465.1194647.WEEKNUMMER464-HRE000139CB_290000_361960.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain"
+}

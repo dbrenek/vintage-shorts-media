@@ -1,0 +1,35 @@
+{
+ "name": "03_1939_The_Hague_Antwerp",
+ "page": "hockey",
+ "kicker": "1939 · THE HAGUE VS ANTWERP",
+ "title": "1939: THE HAGUE VS ANTWERP, AND A PILE-UP",
+ "hook": [
+  25.0,
+  29.0
+ ],
+ "pieces": [
+  [
+   2.0,
+   58.3
+  ]
+ ],
+ "lines": [
+  [
+   2.0,
+   7.0,
+   "The Hague take on Antwerp on indoor ice."
+  ],
+  [
+   25.0,
+   29.0,
+   "A collision sends two players crashing to the ice."
+  ],
+  [
+   44.0,
+   48.0,
+   "The puck flies around the Antwerp goal."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/11/93/1206173.1193216.WEEKNUMMER391-HRE0000D8B6_3106000_3166000.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain"
+}
