@@ -1,0 +1,60 @@
+{
+ "name": "21_1956_Circus_Dogs_Football",
+ "page": "soccer",
+ "kicker": "1956 · WARSAW STATE CIRCUS IN BUCHAREST",
+ "title": "A REAL FOOTBALL MATCH… PLAYED BY DOGS",
+ "hook": [
+  45.5,
+  50.5
+ ],
+ "pieces": [
+  [
+   0.4,
+   5.2
+  ],
+  [
+   33.0,
+   68.5
+  ]
+ ],
+ "lines": [
+  [
+   0.4,
+   5.0,
+   "Our capital has been hosting the artists of the Warsaw State Circus for several months."
+  ],
+  [
+   35.0,
+   38.0,
+   "And now we're watching a genuine football match."
+  ],
+  [
+   41.0,
+   43.0,
+   "The goalkeepers of both teams are in position."
+  ],
+  [
+   43.0,
+   46.5,
+   "From the start, the match is played at a lively pace."
+  ],
+  [
+   53.0,
+   56.0,
+   "The rules of the game are strictly respected."
+  ],
+  [
+   61.0,
+   66.0,
+   "In the 15th minute, after a precise pass, they score."
+  ],
+  [
+   66.0,
+   68.0,
+   "GOAL!"
+  ]
+ ],
+ "src_url": "https://resource.culturalia.ro/public/2000/01/01/_B-ANF/2020/martie/resurse_video_tabel/AI-14-1956-De%20peste%20hotare.mov",
+ "credit": "Footage: Romanian National Film Archive · CC BY-SA 4.0",
+ "crop": "944:704:168:8"
+}
