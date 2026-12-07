@@ -1,0 +1,51 @@
+{
+ "name": "18_1957_Womens_Football_Germany_Holland",
+ "page": "soccer",
+ "kicker": "1957 · WOMEN'S FOOTBALL: GERMANY 4–2 HOLLAND",
+ "title": "WOMEN'S FOOTBALL, 1957: GERMANY 4–2 HOLLAND",
+ "hook": [
+  90.5,
+  95.0
+ ],
+ "pieces": [
+  [
+   66.8,
+   103.6
+  ]
+ ],
+ "lines": [
+  [
+   67.0,
+   71.0,
+   "Women's football: the West German team against a Dutch selection."
+  ],
+  [
+   72.0,
+   74.0,
+   "1–0 to Holland."
+  ],
+  [
+   74.0,
+   78.0,
+   "Anyone who came to the match just to see something sensational was mistaken."
+  ],
+  [
+   78.0,
+   83.0,
+   "The teams played a spectacular game, in the most complete spirit of sportsmanship."
+  ],
+  [
+   84.0,
+   87.0,
+   "A counter-attack, and it's 1–1."
+  ],
+  [
+   98.0,
+   102.0,
+   "Final result: 4–2 to the German women."
+  ]
+ ],
+ "src_url": "https://resource.culturalia.ro/public/2000/01/01/_B-ANF/2020/aprilie/resurse_video_tabel/AI-20-1957-De%20peste%20hotare.mov",
+ "credit": "Footage: Romanian National Film Archive · CC BY-SA 4.0",
+ "crop": "944:704:168:8"
+}

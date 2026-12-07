@@ -1,0 +1,36 @@
+{
+ "name": "20_1956_Honved_Austria_7_3",
+ "page": "soccer",
+ "kicker": "1956 · BUDAPEST: HONVÉD 7–3 AUSTRIA",
+ "title": "TEN GOALS IN ONE GAME: HONVÉD 7–3 AUSTRIA",
+ "hook": [
+  124.5,
+  129.5
+ ],
+ "pieces": [
+  [
+   66.5,
+   145.0
+  ]
+ ],
+ "lines": [
+  [
+   67.0,
+   75.0,
+   "On 1 April, Budapest hosted the traditional match between the leading clubs of Hungarian and Austrian football: Honvéd and Austria."
+  ],
+  [
+   76.0,
+   80.0,
+   "In this fiercely contested match, no fewer than 10 goals were scored."
+  ],
+  [
+   80.5,
+   84.5,
+   "Final score: 7–3 to Honvéd."
+  ]
+ ],
+ "src_url": "https://resource.culturalia.ro/public/2000/01/01/_B-ANF/2020/martie/resurse_video_tabel/AI-14-1956-Sport.mov",
+ "credit": "Footage: Romanian National Film Archive · CC BY-SA 4.0",
+ "crop": "944:704:168:8"
+}

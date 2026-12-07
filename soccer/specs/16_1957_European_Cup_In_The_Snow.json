@@ -1,0 +1,51 @@
+{
+ "name": "16_1957_European_Cup_In_The_Snow",
+ "page": "soccer",
+ "kicker": "1957 · DINAMO BUCHAREST 3–2 CDNA SOFIA",
+ "title": "THEY PLAYED A EUROPEAN CUP TIE IN THE SNOW",
+ "hook": [
+  99.0,
+  105.0
+ ],
+ "pieces": [
+  [
+   49.0,
+   107.5
+  ]
+ ],
+ "lines": [
+  [
+   49.0,
+   54.0,
+   "Despite the frost and the snow, a great many football fans turned out for the last match of the year."
+  ],
+  [
+   54.0,
+   59.0,
+   "The return match between Dinamo Bucharest and CDNA Sofia, in the European Champions Cup."
+  ],
+  [
+   59.0,
+   65.0,
+   "At this moment the score is 2–2. Dinamo Bucharest are pushing hard to avenge their defeat in Sofia."
+  ],
+  [
+   69.0,
+   72.0,
+   "They attack the visitors' goal again and again."
+  ],
+  [
+   89.0,
+   92.0,
+   "At last, the Bucharest side's superiority pays off."
+  ],
+  [
+   92.0,
+   95.0,
+   "3–2 to Dinamo!"
+  ]
+ ],
+ "src_url": "https://resource.culturalia.ro/public/2000/01/01/_B-ANF/2020/aprilie/resurse_video_tabel/AI-2-1957-Sport.mov",
+ "credit": "Footage: Romanian National Film Archive · CC BY-SA 4.0",
+ "crop": "944:704:168:8"
+}
