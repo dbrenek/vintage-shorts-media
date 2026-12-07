@@ -1,0 +1,46 @@
+{
+ "name": "17_1957_No_Goals_Flying_Keeper",
+ "page": "soccer",
+ "kicker": "1957 · ROMANIA B v USSR B, BUCHAREST",
+ "title": "NO GOALS, BUT WATCH THIS KEEPER FLY",
+ "hook": [
+  63.5,
+  67.5
+ ],
+ "pieces": [
+  [
+   51.5,
+   115.5
+  ]
+ ],
+ "lines": [
+  [
+   52.0,
+   60.0,
+   "At the 23 August Stadium in Bucharest, the second representative teams of the Soviet Union and our country met in a friendly."
+  ],
+  [
+   61.0,
+   66.0,
+   "Right from the start, the Soviet players attack our goal, but the keeper stands up to it."
+  ],
+  [
+   67.0,
+   70.0,
+   "Our forward line goes on the offensive, but can't finish."
+  ],
+  [
+   87.0,
+   95.0,
+   "After the break, the Romanian players dominate and show good technique, but their combinations don't bring the result they wanted."
+  ],
+  [
+   106.0,
+   113.0,
+   "Despite all the efforts of both teams, the score stayed blank right to the end."
+  ]
+ ],
+ "src_url": "https://resource.culturalia.ro/public/2000/01/01/_B-ANF/2020/aprilie/resurse_video_tabel/AI-23-1957-Sport.mov",
+ "credit": "Footage: Romanian National Film Archive · CC BY-SA 4.0",
+ "crop": "944:704:168:8"
+}
