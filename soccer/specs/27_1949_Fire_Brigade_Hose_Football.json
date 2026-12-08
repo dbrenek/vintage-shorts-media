@@ -1,0 +1,66 @@
+{
+ "name": "27_1949_Fire_Brigade_Hose_Football",
+ "page": "soccer",
+ "kicker": "1949 · FIRE BRIGADE FOOTBALL, NETHERLANDS",
+ "title": "FIREMEN PLAYED FOOTBALL WITH FIRE HOSES",
+ "hook": [
+  27.5,
+  32.0
+ ],
+ "pieces": [
+  [
+   2.0,
+   40.0
+  ]
+ ],
+ "lines": [
+  [
+   2.0,
+   7.0,
+   "When 36 firemen hold a match, everything happens even faster than at a real fire."
+  ],
+  [
+   7.0,
+   12.0,
+   "Right after kick-off, it was clear the Eindhoven men wouldn't win this one at a stroll."
+  ],
+  [
+   12.0,
+   15.0,
+   "Even hose No. 11 on the Brabant side had his say."
+  ],
+  [
+   15.0,
+   18.0,
+   "At one point, the Brabant stopper commits a foul."
+  ],
+  [
+   18.0,
+   22.0,
+   "The referee awards a free spray on the edge of the penalty area."
+  ],
+  [
+   22.0,
+   26.0,
+   "Straight after, the Eindhoven goal and the crowd were put under high pressure."
+  ],
+  [
+   26.0,
+   30.0,
+   "The cameraman quickly escaped the pressure… but not quite quickly enough."
+  ],
+  [
+   30.0,
+   34.0,
+   "For a moment, a shower threatened to wash the match out,"
+  ],
+  [
+   34.0,
+   38.5,
+   "but Eindhoven sprayed home the winner just before the end."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/06/16/616293.616276.WEEKNUMMER492-HRE000132B5.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "352:264:0:12"
+}
