@@ -483,7 +483,7 @@
    "page_url": "https://www.openbeelden.nl/media/1216356",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 50 uit 1949.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1196921",
@@ -902,7 +902,8 @@
    "page_url": "https://www.openbeelden.nl/media/1216718",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 27 uit 1949.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "rejected",
+   "reason": "not football (sports week parade and waiters' cycle race)"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_618242",
@@ -1232,7 +1233,7 @@
    "page_url": "https://www.openbeelden.nl/media/1216740",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 24 uit 1949.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1254001",
@@ -1586,7 +1587,7 @@
    "page_url": "https://culturalia.ro/entities/128cb797-5cf8-446d-8fba-7d92051622d8/view",
    "description": "Primul meci de fotbal al sezonului de primăvară s-a desfășurat la Bacău, unde Dinamo București învinge pe Dinamo Bacău cu scorul de 1-0. La București, meciul dintre Locomotiva Grivița Roșie și Minerul Petroșani, încheiat cu scorul de 1-1, s-a desfășurat î",
    "provider": "Romanian National Film Archive",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_79601",
@@ -1809,7 +1810,7 @@
    "page_url": "https://culturalia.ro/entities/5022376b-6e8b-4481-9a7c-d8d8159e6034/view",
    "description": "La Grunau în RDG are loc o cursă de bărci cu motor de mare viteză („papuci zburători”). Câștigă Müller din Dresda; Aspecte din cursa auto de la Indianapolis. Este remarcat Paul Russo. Locul întâi este ocupat de Pat Flaherty; Sudul Franței cunoaște și el o",
    "provider": "Romanian National Film Archive",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/931/Culturalia_6d72d81d_80fa_4980_94ca_6d5b7ee9d3f1",

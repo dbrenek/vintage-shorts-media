@@ -1,0 +1,60 @@
+{
+ "name": "22_1956_Spring_Football_In_The_Snow",
+ "page": "soccer",
+ "kicker": "1956 · ROMANIAN LEAGUE IN THE SNOW",
+ "title": "SPRING KICKED OFF. SPRING DIDN'T SHOW UP.",
+ "hook": [
+  64.5,
+  68.5
+ ],
+ "pieces": [
+  [
+   0.0,
+   29.6
+  ],
+  [
+   31.2,
+   77.5
+  ]
+ ],
+ "lines": [
+  [
+   0.0,
+   4.0,
+   "The spring season of the football championship has begun."
+  ],
+  [
+   4.0,
+   9.0,
+   "The players turned up, but spring was not quite so punctual."
+  ],
+  [
+   17.0,
+   25.0,
+   "In Bacău, Dinamo Bucharest had to fight hard to win 1–0 against newly promoted Dinamo Bacău."
+  ],
+  [
+   31.0,
+   38.0,
+   "In Bucharest, at the Giulești stadium, Minerul Petroșani met Locomotiva Grivița Roșie."
+  ],
+  [
+   61.0,
+   67.0,
+   "In the first half, Locomotiva opened the scoring."
+  ],
+  [
+   67.0,
+   73.0,
+   "Both teams showed good physical preparation and kept up a lively pace."
+  ],
+  [
+   73.0,
+   77.0,
+   "The match ended level: 1–1."
+  ]
+ ],
+ "src_url": "https://resource.culturalia.ro/public/2000/01/01/_B-ANF/2020/martie/resurse_video_tabel/AI-12-1956-Fotbal.mov",
+ "credit": "Footage: Romanian National Film Archive · CC BY-SA 4.0",
+ "crop": "944:704:168:8"
+}
