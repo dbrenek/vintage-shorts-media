@@ -1,0 +1,58 @@
+{
+ "name": "16_1919_Weber_Sports_Hockey",
+ "page": "hockey",
+ "kicker": "1919 · WEBER SPORTS HOCKEY TEAM",
+ "title": "A 1919 COMPANY HOCKEY GAME, FILMED BY FORD",
+ "hook": [
+  332.0,
+  336.5
+ ],
+ "pieces": [
+  [
+   280.0,
+   289.5
+  ],
+  [
+   291.5,
+   317.5
+  ],
+  [
+   319.0,
+   346.0
+  ],
+  [
+   350.0,
+   364.0
+  ]
+ ],
+ "lines": [
+  [
+   280.0,
+   285.0,
+   "1919: the Weber and Company ice hockey team, \"Weber Sports\", with officials."
+  ],
+  [
+   285.5,
+   289.5,
+   "A player poses with an official."
+  ],
+  [
+   292.0,
+   300.0,
+   "Then the game itself: a company hockey match on an outdoor rink."
+  ],
+  [
+   320.0,
+   326.0,
+   "Sticks, skates, and not a helmet in sight."
+  ],
+  [
+   350.0,
+   356.0,
+   "Filmed by the Ford Motor Company."
+  ]
+ ],
+ "src_url": "https://archive.org/download/fc-fc-53/fc-fc-53.mp4",
+ "credit": "Footage: Ford Motor Company Film Collection, U.S. National Archives (FC-FC-53) · Public Domain",
+ "crop": "iw*0.94:ih*0.94"
+}

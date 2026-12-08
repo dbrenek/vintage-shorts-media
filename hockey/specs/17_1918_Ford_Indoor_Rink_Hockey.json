@@ -1,0 +1,72 @@
+{
+ "name": "17_1918_Ford_Indoor_Rink_Hockey",
+ "page": "hockey",
+ "kicker": "1918 · FORD ANIMATED WEEKLY",
+ "title": "NO HELMETS. NO MASKS. HOCKEY IN 1918",
+ "hook": [
+  527.5,
+  532.0
+ ],
+ "pieces": [
+  [
+   386.0,
+   391.0
+  ],
+  [
+   420.0,
+   428.0
+  ],
+  [
+   466.0,
+   478.0
+  ],
+  [
+   494.0,
+   541.0
+  ],
+  [
+   542.0,
+   548.0
+  ]
+ ],
+ "lines": [
+  [
+   386.0,
+   391.0,
+   "Ford Animated Weekly, around 1918: an indoor ice rink."
+  ],
+  [
+   420.0,
+   428.0,
+   "Attendants help the ladies into their skates."
+  ],
+  [
+   466.0,
+   478.0,
+   "Fancy skating on the indoor rink."
+  ],
+  [
+   494.0,
+   500.0,
+   "And then: ice hockey, between two unidentified teams."
+  ],
+  [
+   502.0,
+   510.0,
+   "No helmets, no masks."
+  ],
+  [
+   528.0,
+   532.0,
+   "A scramble in front of the net. The goalie goes down."
+  ],
+  [
+   542.0,
+   548.0,
+   "The team in their striped sweaters."
+  ]
+ ],
+ "src_url": "https://archive.org/download/fc-fc-41/fc-fc-41.mp4",
+ "credit": "Footage: Ford Motor Company Film Collection, U.S. National Archives (FC-FC-41) · Public Domain",
+ "crop": "iw*0.94:ih*0.94"
+}

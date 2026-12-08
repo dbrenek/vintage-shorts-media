@@ -1,0 +1,49 @@
+{
+ "name": "15_1925_Baarn_First_Ice",
+ "page": "hockey",
+ "kicker": "1925 · BAARN ICE CLUB, NETHERLANDS",
+ "title": "FIRST ICE OF 1925? OUT CAME THE STICKS",
+ "hook": [
+  47.0,
+  51.5
+ ],
+ "pieces": [
+  [
+   2.0,
+   10.0
+  ],
+  [
+   10.0,
+   20.0
+  ],
+  [
+   26.0,
+   52.0
+  ]
+ ],
+ "lines": [
+  [
+   2.0,
+   9.0,
+   "Baarn, 1925: the first ice of the winter at the local ice club."
+  ],
+  [
+   10.0,
+   19.5,
+   "Skates on first, of course."
+  ],
+  [
+   26.0,
+   34.0,
+   "And out come the hockey sticks."
+  ],
+  [
+   36.0,
+   46.0,
+   "Flat caps, wool jumpers and plenty of enthusiasm."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/49/49335.49323.WEEKNUMMER253-HRE00015701.ogv",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "352:264:0:12"
+}

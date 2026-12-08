@@ -122,7 +122,7 @@
    "page_url": "https://www.openbeelden.nl/media/49324",
    "description": "Skating at Baarn ice club, including about 23 s of hockey playing.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/931/Culturalia_44ff4dd5_cbf7_4675_8e16_e8c8f862ab28",
@@ -133,7 +133,7 @@
    "page_url": "https://culturalia.ro/entities/44ff4dd5-cbf7-4675-8e16-e8c8f862ab28/view",
    "description": "Foreign news roundup; matched an ice hockey search, check for an ice hockey segment.",
    "provider": "Romanian National Film Archive",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/08621/13530712747471353071274747",
@@ -218,6 +218,66 @@
    "description": "Footage: \"King Snow Holds Court\", U.S. Department of Agriculture Forest Service, U.S. National Archives (33.159), public domain.",
    "provider": "Internet Archive mirror",
    "status": "used"
+  },
+  {
+   "europeana_id": null,
+   "source": "archive.org/un-un-v32-22",
+   "title": "Universal Newsreel Vol. 32, Release 22 (16 Mar 1959): Canada downs U.S.S.R. in world hockey, Prague",
+   "date": "1959-03-16",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "video_url": "https://archive.org/download/un-un-v32-22/un-un-v32-22.mp4",
+   "page_url": "https://archive.org/details/un-un-v32-22",
+   "description": "Universal Newsreel donated to the U.S. National Archives (public domain). Hockey item at 262-326 s.",
+   "provider": "Internet Archive mirror (U.S. National Archives / FedFlix)",
+   "status": "used"
+  },
+  {
+   "europeana_id": null,
+   "source": "archive.org/fc-fc-53",
+   "title": "Ford Film Collection FC-FC-53 (1919): Weber Sports ice hockey team, intra-company game",
+   "date": "1919",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "video_url": "https://archive.org/download/fc-fc-53/fc-fc-53.mp4",
+   "page_url": "https://archive.org/details/fc-fc-53",
+   "description": "Ford Motor Company Film Collection, U.S. National Archives. Hockey at 280-412 s; speed and figure skating after.",
+   "provider": "Internet Archive mirror (U.S. National Archives / FedFlix)",
+   "status": "used"
+  },
+  {
+   "europeana_id": null,
+   "source": "archive.org/fc-fc-41",
+   "title": "Ford Animated Weekly FC-FC-41 (c.1918): indoor rink, skating and ice hockey",
+   "date": "1918",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "video_url": "https://archive.org/download/fc-fc-41/fc-fc-41.mp4",
+   "page_url": "https://catalog.archives.gov/id/90579",
+   "description": "Ford Motor Company Film Collection, U.S. National Archives. Rink and hockey at 386-560 s.",
+   "provider": "Internet Archive mirror (U.S. National Archives / FedFlix)",
+   "status": "used"
+  },
+  {
+   "europeana_id": null,
+   "source": "archive.org/fc-fc-4226",
+   "title": "Ford News FC-FC-4226 (1934): Detroit Red Wings 3, Ottawa Senators 0",
+   "date": "1934",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "video_url": null,
+   "page_url": "https://archive.org/details/fc-fc-4226",
+   "description": "Ford News item with professional hockey.",
+   "provider": "Internet Archive mirror (U.S. National Archives / FedFlix)",
+   "status": "rejected",
+   "reason": "NHL game (Red Wings v Senators); pipeline rule: nothing NHL"
+  },
+  {
+   "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_630200",
+   "title": "Kinderspel",
+   "date": "1939-11-11",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "video_url": "https://www.openbeelden.nl/files/06/30/630214.630199.BG_34179.mp4",
+   "page_url": "https://www.openbeelden.nl/media/630200",
+   "description": "Children's street games incl. a brief ice hockey / skating shot; mostly children playing soldiers. Probably too little hockey for a short; check before use.",
+   "provider": "Netherlands Institute for Sound & Vision",
+   "status": "unused"
   }
  ]
 }
