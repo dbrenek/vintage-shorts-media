@@ -76,7 +76,8 @@
    "page_url": "https://www.openbeelden.nl/media/1185365",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 44 uit 1947.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "31_1947_South_Netherlands_Luxembourg_2_3"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1217065",
@@ -120,7 +121,8 @@
    "page_url": "https://www.openbeelden.nl/media/151434",
    "description": "At the PSV-sportpark in Eindhoven, the South-Netherlands team plays against Luxembourg (2-3).",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "rejected",
+   "reason": "Same 1947 newsreel item as the SEMI INTERNATIONAAL ZUID-NEDERLAND - LUXEMBURG candidate (used for short 31)."
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_617437",
@@ -802,7 +804,8 @@
    "page_url": "https://www.openbeelden.nl/media/1154170",
    "description": "In Oslo wordt de interlandwedstrijd Nederland-Noorwegen gespeeld (2-1). Aan Nederlandse kant spelen mee: Joop Stoffelen; Jeu van Bun; Piet Kraak; Rinus Terlouw; Arie de Vroet; Henk Schijvenaar; Cock van der Tuyn; Kees Rijvers; André Roosenburg; Faas Wilkes, Mick Clavan. Nederlandse doelpunten van Cl",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "32_1948_Norway_Netherlands_1_2"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_956539",
