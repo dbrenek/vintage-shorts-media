@@ -1,0 +1,71 @@
+{
+ "name": "33_1947_Football_On_Motorbikes",
+ "page": "soccer",
+ "kicker": "1947 · MOTORBIKE FOOTBALL, DORDRECHT",
+ "title": "THEY PLAYED FOOTBALL ON MOTORBIKES IN 1947",
+ "hook": [
+  24.5,
+  29.0
+ ],
+ "pieces": [
+  [
+   0.3,
+   65.8
+  ]
+ ],
+ "lines": [
+  [
+   0.3,
+   8,
+   "Two guesses. Grass-track racing? Wrong. Cross-country? Also wrong."
+  ],
+  [
+   8,
+   11,
+   "This is it: football on motorbikes."
+  ],
+  [
+   11,
+   14,
+   "A game of skill that's hugely popular in France."
+  ],
+  [
+   14,
+   19,
+   "The Netherlands got to know it in Dordrecht these past days, when two French five-a-side teams showed how it's done."
+  ],
+  [
+   19,
+   24,
+   "It's a fast game where football technique matters less than riding skill."
+  ],
+  [
+   24,
+   25.5,
+   "What did I tell you?"
+  ],
+  [
+   45,
+   49,
+   "The goalkeepers are the only ones allowed to play the ball with their hands,"
+  ],
+  [
+   49,
+   51,
+   "as long as they stay on their motorbikes."
+  ],
+  [
+   51,
+   54,
+   "It seems to us the referee won't always be able to keep up,"
+  ],
+  [
+   54,
+   58,
+   "especially when you consider speeds of 60 km an hour are often reached."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/11/85/1186968.1185142.WEEKNUMMER473-HRE0000CE6C_1497000_1563000.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}

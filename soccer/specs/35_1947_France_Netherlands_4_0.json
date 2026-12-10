@@ -1,0 +1,69 @@
+{
+ "name": "35_1947_France_Netherlands_4_0",
+ "page": "soccer",
+ "kicker": "1947 · FRANCE 4–0 NETHERLANDS, PARIS",
+ "title": "NOBODY SAW THIS 4–0 COMING IN PARIS",
+ "hook": [
+  41.5,
+  45.5
+ ],
+ "pieces": [
+  [
+   1,
+   18
+  ],
+  [
+   31,
+   47
+  ],
+  [
+   52,
+   91
+  ]
+ ],
+ "lines": [
+  [
+   1,
+   8,
+   "In front of more than 40,000 spectators, France kick off the first match the Netherlands have played in Paris since the war."
+  ],
+  [
+   8,
+   14,
+   "Not much forceful play in the first half. Maybe the French, in dark shirts, are slightly better technically,"
+  ],
+  [
+   14,
+   18,
+   "but our Orange eleven can certainly hold its own."
+  ],
+  [
+   31,
+   35,
+   "Nobody suspects the Netherlands will lose this match by a big score,"
+  ],
+  [
+   35,
+   39,
+   "not even when the French take the lead after a quarter of an hour."
+  ],
+  [
+   52,
+   58,
+   "After the break the French slowly come on strong, and rather unexpectedly their second goal arrives."
+  ],
+  [
+   61,
+   69,
+   "That goal, and some excellent goalkeeping, rob us of our last hope of a respectable result."
+  ],
+  [
+   69,
+   77,
+   "France score twice more, and so the last international of the 1946–47 season ends in a 4–0 defeat."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/11/86/1189597.1186604.WEEKNUMMER472-HRE00029833_1142000_1236960.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}
