@@ -1,0 +1,83 @@
+{
+ "name": "37_1948_Netherlands_Sweden_1_0",
+ "page": "soccer",
+ "kicker": "1948 · NETHERLANDS 1–0 SWEDEN, AMSTERDAM",
+ "title": "SWEDEN'S BIG REPUTATION DIDN'T SCARE ORANJE",
+ "hook": [
+  83.0,
+  87.5
+ ],
+ "pieces": [
+  [
+   1,
+   15
+  ],
+  [
+   66,
+   97
+  ],
+  [
+   114,
+   128
+  ],
+  [
+   162,
+   172.5
+  ]
+ ],
+ "lines": [
+  [
+   1,
+   7,
+   "The Dutch national team walks into the stadium in Amsterdam together with the Swedes."
+  ],
+  [
+   7,
+   15,
+   "After the usual opening ceremony, with 63,000 people watching, Sweden kick off."
+  ],
+  [
+   66,
+   75,
+   "The Netherlands aren't the least bit impressed by the Swedish team's reputation, and play an excellent, fast game."
+  ],
+  [
+   75,
+   81,
+   "After eleven minutes the Netherlands take the lead. Rijvers brings the ball forward."
+  ],
+  [
+   81,
+   92,
+   "Via a teammate it reaches Wilkes, who smashes it in."
+  ],
+  [
+   92,
+   97,
+   "It's 1–0 to the Netherlands! Straight away the Swedes head for the Dutch goal again."
+  ],
+  [
+   114,
+   120,
+   "Then Rijvers gets the ball. He passes to Lenstra, who storms towards goal."
+  ],
+  [
+   120,
+   128,
+   "A defender blocks his way, but he wins the ball back and hits the bar."
+  ],
+  [
+   162,
+   165,
+   "So the end comes with the same score as at half-time: 1–0."
+  ],
+  [
+   165,
+   172.5,
+   "With this win, the Orange team has come through the 1947–48 international season unbeaten."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/11/54/1154383.1154378.WEEKNUMMER482-HRE00015884_2336000_2511960.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}

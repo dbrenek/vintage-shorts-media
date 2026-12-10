@@ -21,7 +21,8 @@
    "page_url": "https://www.openbeelden.nl/media/1185138",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 34 uit 1947.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "33_1947_Football_On_Motorbikes"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1240547",
@@ -110,7 +111,8 @@
    "page_url": "https://www.openbeelden.nl/media/81270",
    "description": "The Feyenoord Stadium in Rotterdam is the scene of the Netherlands/Belgium football match (2-2). The following players played on the Dutch side (white pants): Han Engelsman; Henk Schijvenaar; Piet Kraak; Jeu van Run; Rinus Terlouw; Arie de Vroet; Joop Stoffelen; Kees Rijvers; Faas Wilkes; Rinus Scha",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "36_1948_Netherlands_Belgium_2_2"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_151434",
@@ -210,7 +212,8 @@
    "page_url": "https://www.openbeelden.nl/media/1186622",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 39 uit 1947.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "34_1947_Netherlands_Switzerland_6_2"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1241198",
@@ -639,7 +642,8 @@
    "page_url": "https://www.openbeelden.nl/media/1154379",
    "description": "In het Olympisch Stadion te Amsterdam speelt Nederland tegen Zweden (1-0). Aan Nederlandse kant spelen mee: Joop Stoffelen; Jeu van Bun; Piet Kraak; Rinus Terlouw; Henk Schijvenaar; Arie de Vroet; Cock van der Tuyn; Kees Rijvers; André Roosenburg; Faas Wilkes; Abe Lenstra. Doelpunt van Wilkes. De Zw",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "37_1948_Netherlands_Sweden_1_0"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1252490",
@@ -861,7 +865,8 @@
    "page_url": "https://www.openbeelden.nl/media/1186598",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 22 uit 1947.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "35_1947_France_Netherlands_4_0"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1248636",
@@ -1916,7 +1921,8 @@
    "page_url": "https://www.openbeelden.nl/media/651761",
    "description": "A number of elderly Rotterdammers go out for a day to Hook of Holland. SHOTS: A long line of elderly men and women approach across the quay and board the saloon boat \"The Scheldt\"; the ship sails through the harbor; during the boat ride, the ladies drink a cup of chocolate and the men smoke a cigar;",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "rejected",
+   "reason": "Day trip for elderly Rotterdammers; football is only a ~13 s aside, too short for a short."
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_683494",
