@@ -257,7 +257,8 @@
    "page_url": "https://www.openbeelden.nl/media/1185080",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 15 uit 1947.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "41_1947_Netherlands_Belgium_2_1"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1236471",
@@ -389,7 +390,8 @@
    "page_url": "https://www.openbeelden.nl/media/1185813",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 12 uit 1947.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "40_1947_National_Team_Mud_Training"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_788212",
@@ -543,7 +545,8 @@
    "page_url": "https://www.openbeelden.nl/media/1185152",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 19 uit 1947.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "38_1947_Rest_Of_Europe_Trial_Rotterdam"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1193065",
@@ -587,7 +590,8 @@
    "page_url": "https://www.openbeelden.nl/media/1185235",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 19 uit 1947.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "39_1947_Belgium_Netherlands_1_2_Antwerp"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1236583",
@@ -775,7 +779,8 @@
    "page_url": "https://www.openbeelden.nl/media/1185572",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 35 uit 1947.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "rejected",
+   "reason": "police sports tournament; football is only ~15 s, rest is show jumping and fencing"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1193107",

@@ -1,0 +1,54 @@
+{
+ "name": "40_1947_National_Team_Mud_Training",
+ "page": "soccer",
+ "kicker": "1947 · NATIONAL SQUAD TRAINING, EDE",
+ "title": "THE NATIONAL TEAM TRAINED ON THIS MUDBATH",
+ "hook": [
+  83.0,
+  89.0
+ ],
+ "pieces": [
+  [
+   0,
+   34
+  ],
+  [
+   49,
+   66
+  ],
+  [
+   76,
+   91
+  ]
+ ],
+ "lines": [
+  [
+   0,
+   5.5,
+   "Peat dust, shovels and brooms had to be brought in"
+  ],
+  [
+   5.5,
+   11,
+   "to make the pitch of second-division Ede, where the national squad would play practice games, halfway playable."
+  ],
+  [
+   13,
+   18,
+   "Under normal circumstances this pitch would still have been declared unfit,"
+  ],
+  [
+   18,
+   22,
+   "but with tough internationals just around the corner, nobody is too fussy."
+  ],
+  [
+   49,
+   52.5,
+   "Even at half-time, the players got no rest."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/11/85/1188182.1185817.WEEKNUMMER471-HRE00013999_983400_1076280.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}

@@ -1,0 +1,116 @@
+{
+ "name": "41_1947_Netherlands_Belgium_2_1",
+ "page": "soccer",
+ "kicker": "1947 · NETHERLANDS 2–1 BELGIUM, AMSTERDAM",
+ "title": "THEY BEAT BELGIUM IN A HOWLING GALE",
+ "hook": [
+  73.0,
+  79.0
+ ],
+ "pieces": [
+  [
+   1,
+   15
+  ],
+  [
+   21,
+   25.5
+  ],
+  [
+   60,
+   80
+  ],
+  [
+   88,
+   96
+  ],
+  [
+   144,
+   155.5
+  ],
+  [
+   177,
+   190
+  ]
+ ],
+ "lines": [
+  [
+   1,
+   4,
+   "Today is once again all about the Netherlands–Belgium match."
+  ],
+  [
+   4,
+   8,
+   "From the morning on, thousands upon thousands head for the Olympic Stadium."
+  ],
+  [
+   8,
+   11,
+   "The stadium square offers the familiar picture."
+  ],
+  [
+   11,
+   15,
+   "Inside the walls, the band strikes up a march."
+  ],
+  [
+   21,
+   25.5,
+   "The teams walk onto the pitch together and line up in front of the main stand."
+  ],
+  [
+   60,
+   64,
+   "A near-gale is blowing, which of course has a big effect on the game."
+  ],
+  [
+   64,
+   68,
+   "Even so, the Netherlands take the lead after six minutes,"
+  ],
+  [
+   68,
+   72,
+   "when a forward puts a cross past the Belgian keeper."
+  ],
+  [
+   90,
+   94,
+   "Not three minutes later, with some lovely passing, the Belgians make it level."
+  ],
+  [
+   144,
+   146,
+   "After half-time, a different picture."
+  ],
+  [
+   146,
+   150,
+   "With the slight help of the wind, the Netherlands go all out and push Belgium back."
+  ],
+  [
+   150,
+   155.5,
+   "The Red Devils still break forward, but our defence plays more solidly than in the first half."
+  ],
+  [
+   177,
+   180,
+   "Then, after a good quarter of an hour, comes the second Dutch goal."
+  ],
+  [
+   180,
+   182,
+   "Wilkes has gone down."
+  ],
+  [
+   182,
+   190,
+   "The ball is worked across to the same forward, who again finishes well, and wins the match for the Netherlands."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/11/85/1186870.1185084.WEEKNUMMER471-HRE000139A3_2500000_2694960.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}
