@@ -1,0 +1,46 @@
+{
+ "name": "45_1944_Cup_Final_Willem_II_9_2",
+ "page": "soccer",
+ "kicker": "1944 · DUTCH CUP FINAL, WILLEM II 9–2 GROENE STER",
+ "title": "NINE GOALS IN A CUP FINAL",
+ "hook": [
+  17,
+  21.5
+ ],
+ "pieces": [
+  [
+   0.3,
+   60
+  ]
+ ],
+ "lines": [
+  [
+   0.4,
+   5.5,
+   "The final of the Dutch football cup: Willem II against Groene Ster."
+  ],
+  [
+   6.1,
+   8.3,
+   "Willem II wear the striped shirts."
+  ],
+  [
+   23,
+   29,
+   "In the crowd, supporters in paper hats."
+  ],
+  [
+   44.9,
+   47.1,
+   "Willem II win the cup, 9–2."
+  ],
+  [
+   52,
+   58,
+   "The cup is presented."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/10/661694.10247.WEEKNUMMER442-HRE00012836_65360_125840.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}
