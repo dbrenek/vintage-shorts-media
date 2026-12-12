@@ -435,7 +435,8 @@
    "page_url": "https://www.openbeelden.nl/media/1195301",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 11 uit 1946.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "44_1946_Luxembourg_Netherlands_2_6"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1196353",
@@ -568,7 +569,8 @@
    "page_url": "https://www.openbeelden.nl/media/1195329",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 29 uit 1946.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "rejected",
+   "reason": "duplicate of the Haarlem 1946 champions reel (used for 43)"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1236151",
@@ -1337,7 +1339,8 @@
    "page_url": "https://www.openbeelden.nl/media/1195714",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 48 uit 1946.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "42_1946_England_Netherlands_8_2"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_72766",
@@ -1482,7 +1485,8 @@
    "page_url": "https://www.openbeelden.nl/media/81326",
    "description": "Newsreels in which Dutch subjects of a certain week are presented.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "43_1946_Haarlem_Champions_700th_Birthday"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_656789",
