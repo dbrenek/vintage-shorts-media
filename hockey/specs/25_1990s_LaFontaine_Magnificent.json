@@ -1,0 +1,35 @@
+{
+ "name": "25_1990s_LaFontaine_Magnificent",
+ "page": "hockey",
+ "kicker": "1990s · TOP 100 NHL GOALS OF THE DECADE",
+ "title": "“OH MY GOD, WHAT A MAGNIFICENT GOAL”",
+ "hook": [
+  466.5,
+  470.0
+ ],
+ "pieces": [
+  [
+   0.05,
+   9.95
+  ],
+  [
+   462.03,
+   474.2
+  ]
+ ],
+ "lines": [
+  [
+   0.05,
+   3.25,
+   "Pat LaFontaine (No. 100 on the list)"
+  ],
+  [
+   462.03,
+   465.22999999999996,
+   "Pat LaFontaine (No. 33)"
+  ]
+ ],
+ "src_url": "https://youtu.be/blz6cwc7_7M",
+ "credit": "Footage: Jesse Funk (YouTube), \"Top 100 NHL Goals of the Decade (1990-1999)\"",
+ "crop": "960:720:160:0"
+}
