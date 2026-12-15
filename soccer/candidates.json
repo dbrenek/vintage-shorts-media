@@ -930,7 +930,7 @@
    "page_url": "https://www.openbeelden.nl/media/618242",
    "description": "Newsreels in which Dutch subjects of a certain week are presented.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1246554",
@@ -1084,7 +1084,7 @@
    "page_url": "https://www.openbeelden.nl/media/72847",
    "description": "The Feyenoord-Ajax match is played at the Feyenoord grounds in Rotterdam (2-1). During the Second World War, the newsreels of the Polygoon and Profilti film factories were under the control of the German occupiers. Polygoon and Profilti had to work together with the German film rental company Tobis.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_85595",
@@ -1909,7 +1909,8 @@
    "page_url": "https://www.openbeelden.nl/media/73557",
    "description": "At Nijmegen, in a stadium, football teams from the East (East Netherlands?; white trousers) and West played against each other; there was a large audience, including German soldiers. During the Second World War, the newsreels of the Polygoon and Profilti film factories were under the control of the ",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "rejected",
+   "reason": "1944 occupation era; German soldiers in uniform visible in the crowd"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_10245",

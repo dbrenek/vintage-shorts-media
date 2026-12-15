@@ -1,0 +1,41 @@
+{
+ "name": "47_1943_Feyenoord_Ajax_2_1",
+ "page": "soccer",
+ "kicker": "1943 · FEYENOORD 2–1 AJAX",
+ "title": "FEYENOORD VS AJAX IN 1943 — WHO WON?",
+ "hook": [
+  41,
+  46
+ ],
+ "pieces": [
+  [
+   0,
+   53.5
+  ]
+ ],
+ "lines": [
+  [
+   0.2,
+   3.4,
+   "The football season is in full swing."
+  ],
+  [
+   3.5,
+   8.6,
+   "One of the most attractive fixtures: Amsterdam against Rotterdam."
+  ],
+  [
+   8.7,
+   13,
+   "In the Maas city, Feyenoord played Ajax on its old ground."
+  ],
+  [
+   47.5,
+   52.5,
+   "The battle ends in a 2–1 win for the Rotterdammers."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/72/72863.72846.BG_8358.mp4",
+ "credit": "Footage: Polygoon-Profilti / Beeld en Geluid · CC BY-SA 4.0",
+ "crop": "352:264:0:12"
+}

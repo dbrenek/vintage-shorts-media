@@ -1,0 +1,46 @@
+{
+ "name": "48_1943_Circus_Dog_Football",
+ "page": "soccer",
+ "kicker": "1943 · CIRCUS DOG FOOTBALL",
+ "title": "IN 1943 THE STRIKERS HAD FOUR LEGS",
+ "hook": [
+  9.5,
+  13.5
+ ],
+ "pieces": [
+  [
+   0,
+   51.5
+  ]
+ ],
+ "lines": [
+  [
+   0.3,
+   6,
+   "Four-legged footballers, an attraction of Circus Busch."
+  ],
+  [
+   6.2,
+   11.5,
+   "With great zeal and zest for life, the dogs try to score a goal,"
+  ],
+  [
+   11.6,
+   15.7,
+   "and their colleague has his hands full in goal."
+  ],
+  [
+   18,
+   22,
+   "The ball: a giant balloon."
+  ],
+  [
+   38,
+   42,
+   "Up they leap for the ball."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/06/18/618361.618241.WEEKNUMMER430-HRE0001582B.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "352:264:0:12"
+}
