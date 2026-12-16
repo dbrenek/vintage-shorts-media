@@ -1,0 +1,41 @@
+{
+ "name": "50_1942_ADO_AGOVV_5_2",
+ "page": "soccer",
+ "kicker": "1942 · ADO 5–2 AGOVV",
+ "title": "THE HAGUE WENT WILD FOR THIS 1942 TITLE",
+ "hook": [
+  51.5,
+  57
+ ],
+ "pieces": [
+  [
+   0,
+   71.5
+  ]
+ ],
+ "lines": [
+  [
+   0,
+   4.5,
+   "A fierce battle was fought in The Hague's Zuiderpark."
+  ],
+  [
+   4.5,
+   9,
+   "At stake: nothing more or less than the football championship of the Netherlands."
+  ],
+  [
+   9,
+   14.5,
+   "The Hague's ADO and Apeldoorn's AGOVV fought for the title…"
+  ],
+  [
+   14.5,
+   19.5,
+   "…and ADO carried it off in the end, thanks to a 5–2 win."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/72/72805.72790.BG_6703.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "352:264:0:12"
+}

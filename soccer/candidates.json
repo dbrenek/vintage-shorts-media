@@ -10,7 +10,8 @@
    "page_url": "https://www.openbeelden.nl/media/1196318",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 43 uit 1938.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "unused",
+   "note": "silent print (tape hiss only, no narration or music); render.py loudnorm turns the hiss into loud noise, so skipped for now"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1185138",
@@ -66,7 +67,8 @@
    "page_url": "https://www.openbeelden.nl/media/1193275",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 9 uit 1939.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "unused",
+   "note": "silent print (tape hiss only, no narration or music); render.py loudnorm turns the hiss into loud noise, so skipped for now"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1185365",
@@ -281,7 +283,8 @@
    "page_url": "https://www.openbeelden.nl/media/1193723",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 17 uit 1939.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "unused",
+   "note": "silent print (tape hiss only, no narration or music); render.py loudnorm turns the hiss into loud noise, so skipped for now"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1251965",
@@ -448,7 +451,8 @@
    "page_url": "https://www.openbeelden.nl/media/1196353",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 22 uit 1938.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "53_1938_Dutch_East_Indies_Keep_Fit"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1245949",
@@ -559,7 +563,8 @@
    "page_url": "https://www.openbeelden.nl/media/1193065",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 46 uit 1939.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "unused",
+   "note": "silent print (tape hiss only, no narration or music); render.py loudnorm turns the hiss into loud noise, so skipped for now"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1195329",
@@ -672,7 +677,8 @@
    "page_url": "https://www.openbeelden.nl/media/956432",
    "description": "Item uit 1939 over het Olympisch stadion te Amsterdam, dat in 1928 verrees tegenover het oude stadion, waar in 1914 nog de voetbalinterland Nederland-Duitsland werd gespeeld.  Bioscoopjournaals waarin Nederlandse onderwerpen van een bepaalde week worden gepresenteerd.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "52_1939_Olympic_Stadium_50000_Fans"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1248709",
@@ -952,7 +958,8 @@
    "page_url": "https://www.openbeelden.nl/media/73596",
    "description": "Newsreels in which Dutch subjects of a certain week are presented.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "49_1944_VUC_Volewijckers_2_0"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_29985",
@@ -1352,7 +1359,8 @@
    "page_url": "https://www.openbeelden.nl/media/72766",
    "description": "Newsreels in which Dutch subjects of a certain week are presented.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "51_1941_Heracles_PSV_6_1"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_656848",
@@ -1509,7 +1517,8 @@
    "page_url": "https://www.openbeelden.nl/media/72791",
    "description": "Newsreels in which Dutch subjects of a certain week are presented.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "50_1942_ADO_AGOVV_5_2"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_9680",
@@ -1967,7 +1976,8 @@
    "page_url": "https://www.openbeelden.nl/media/3828",
    "description": "Short film about living and working in and around Schiedam.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "rejected",
+   "reason": "not football: 1941 city film about living and working in Schiedam"
   }
  ]
 }
