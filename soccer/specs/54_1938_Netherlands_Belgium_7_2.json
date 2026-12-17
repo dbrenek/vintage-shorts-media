@@ -1,0 +1,100 @@
+{
+ "name": "54_1938_Netherlands_Belgium_7_2",
+ "page": "soccer",
+ "kicker": "1938 · NETHERLANDS 7–2 BELGIUM",
+ "title": "1938: HOLLAND PUT SEVEN PAST BELGIUM",
+ "hook": [
+  54,
+  59.5
+ ],
+ "pieces": [
+  [
+   46,
+   62
+  ],
+  [
+   67.4,
+   75
+  ],
+  [
+   79,
+   87
+  ],
+  [
+   95.2,
+   101
+  ],
+  [
+   103.2,
+   110
+  ],
+  [
+   125,
+   137.7
+  ],
+  [
+   137.7,
+   156
+  ]
+ ],
+ "lines": [
+  [
+   46,
+   52,
+   "Netherlands v Belgium, 1938."
+  ],
+  [
+   52.3,
+   60,
+   "1–0 to the Netherlands."
+  ],
+  [
+   67.7,
+   74,
+   "2–0."
+  ],
+  [
+   79.2,
+   86,
+   "Belgium pull one back: 2–1."
+  ],
+  [
+   95.5,
+   100.5,
+   "3–1."
+  ],
+  [
+   103.5,
+   109.5,
+   "4–1."
+  ],
+  [
+   125.2,
+   130.5,
+   "Belgium again: 4–2."
+  ],
+  [
+   131,
+   137.5,
+   "5–2."
+  ],
+  [
+   138,
+   144.5,
+   "6–2."
+  ],
+  [
+   144.7,
+   150,
+   "7–2!"
+  ],
+  [
+   150.5,
+   156,
+   "Final score: seven goals to two."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/11/96/1199159.1196925.WEEKNUMMER380-HRE00015538_59000_217960.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}

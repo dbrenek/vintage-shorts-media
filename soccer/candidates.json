@@ -361,7 +361,8 @@
    "page_url": "https://www.openbeelden.nl/media/1195904",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 21 uit 1938.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "unused",
+   "note": "only 28 s and the same Dutch East Indies squad as short 53; hold back so the topic is not repeated"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1240428",
@@ -485,7 +486,8 @@
    "page_url": "https://www.openbeelden.nl/media/1250197",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 16 uit 1936.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "unused",
+   "note": "music track with a short, garbled boys' dialogue at the end that could not be transcribed reliably; skipped for now"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1216356",
@@ -507,7 +509,8 @@
    "page_url": "https://www.openbeelden.nl/media/1196921",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 9 uit 1938.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "54_1938_Netherlands_Belgium_7_2"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1248573",
@@ -529,7 +532,8 @@
    "page_url": "https://www.openbeelden.nl/media/1253218",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 49 uit 1937.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "unused",
+   "note": "very dark print, no narration, only a 2-0 score card visible; skipped for now"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1229469",
@@ -777,7 +781,8 @@
    "page_url": "https://www.openbeelden.nl/media/1196760",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 13 uit 1938.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "57_1938_Belgium_Netherlands_Derby"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1185572",
@@ -800,7 +805,8 @@
    "page_url": "https://www.openbeelden.nl/media/1193107",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 24 uit 1939.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "55_1939_Netherlands_Yugoslavia_4_1"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1235643",
@@ -1025,7 +1031,8 @@
    "page_url": "https://www.openbeelden.nl/media/1253554",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 45 uit 1937.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "58_1937_Netherlands_France_2_3"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1235804",
@@ -1157,7 +1164,8 @@
    "page_url": "https://www.openbeelden.nl/media/1250504",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 45 uit 1936.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "56_1936_Netherlands_Norway_3_3"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1247887",
@@ -1212,7 +1220,8 @@
    "page_url": "https://www.openbeelden.nl/media/787052",
    "description": "Presentation of HVV players in goal 15. Presentation of Sparta players at field 16. Players of both teams on camera walking over bridge to field (?) 22\". Total high level overview shot of some game fragments, pretty dark 59\". The result is 1-0.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "unused",
+   "note": "no audio track at all (about -72 dB); render loudnorm would amplify noise; skipped for now"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_785818",
@@ -1562,7 +1571,8 @@
    "page_url": "https://www.openbeelden.nl/media/785791",
    "description": "Bioscoopjournaals waarin Nederlandse onderwerpen van een bepaalde week worden gepresenteerd.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "unused",
+   "note": "no audio track at all (about -72 dB); render loudnorm would amplify noise; skipped for now"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_9604",
@@ -1907,7 +1917,8 @@
    "page_url": "https://www.openbeelden.nl/media/617642",
    "description": "Clownish rugby match by dressed up people in Rotterdam. After the match the players drink beer together.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "rejected",
+   "reason": "rugby, not football (wrong sport); also low-res 352x288"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_73557",

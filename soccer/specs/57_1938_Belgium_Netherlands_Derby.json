@@ -1,0 +1,68 @@
+{
+ "name": "57_1938_Belgium_Netherlands_Derby",
+ "page": "soccer",
+ "kicker": "1938 · BELGIUM v NETHERLANDS",
+ "title": "1938: THE LOW COUNTRIES DERBY IN BELGIUM",
+ "hook": [
+  130,
+  135.5
+ ],
+ "pieces": [
+  [
+   6,
+   20
+  ],
+  [
+   44,
+   56
+  ],
+  [
+   115,
+   138
+  ],
+  [
+   196,
+   215
+  ]
+ ],
+ "lines": [
+  [
+   6,
+   13,
+   "1938: Belgium v the Netherlands."
+  ],
+  [
+   13,
+   20,
+   "Supporters pour in by train and tram."
+  ],
+  [
+   44,
+   56,
+   "A packed stadium, and a band on the pitch."
+  ],
+  [
+   122.5,
+   130,
+   "Van Spaandonck scores for the Netherlands: 0–1."
+  ],
+  [
+   134.5,
+   138,
+   "The fans erupt."
+  ],
+  [
+   200.5,
+   208,
+   "The Belgians equalise: 1–1."
+  ],
+  [
+   210,
+   215,
+   "And the home crowd celebrates."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/11/96/1199412.1196764.WEEKNUMMER381-HRE0001553A_2326400_2541560.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}

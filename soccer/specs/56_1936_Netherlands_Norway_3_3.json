@@ -1,0 +1,81 @@
+{
+ "name": "56_1936_Netherlands_Norway_3_3",
+ "page": "soccer",
+ "kicker": "1936 · NETHERLANDS 3–3 NORWAY",
+ "title": "1936: HOLLAND v NORWAY, SIX GOALS, NO WINNER",
+ "hook": [
+  240.5,
+  246
+ ],
+ "pieces": [
+  [
+   2,
+   12
+  ],
+  [
+   137,
+   149
+  ],
+  [
+   168,
+   178
+  ],
+  [
+   210,
+   220
+  ],
+  [
+   231,
+   247
+  ],
+  [
+   254,
+   271
+  ]
+ ],
+ "lines": [
+  [
+   2,
+   7,
+   "Netherlands v Norway, 1936."
+  ],
+  [
+   7,
+   12,
+   "The teams walk out."
+  ],
+  [
+   139.5,
+   146,
+   "1–1."
+  ],
+  [
+   169.5,
+   177,
+   "2–1 to the Netherlands."
+  ],
+  [
+   212,
+   219,
+   "Norway level it: 2–2."
+  ],
+  [
+   233,
+   240,
+   "Now Norway lead: 2–3."
+  ],
+  [
+   256,
+   263,
+   "But the Dutch hit back: 3–3!"
+  ],
+  [
+   264,
+   271,
+   "Six goals, and honours even."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/12/50/1261503.1250508.WEEKNUMMER364-HRE0000D9CD_2139000_2410000.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}
