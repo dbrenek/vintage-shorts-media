@@ -1,0 +1,62 @@
+{
+ "name": "63_1937_Netherlands_Belgium_Revenge",
+ "page": "soccer",
+ "kicker": "1937 · NETHERLANDS 1–0 BELGIUM",
+ "title": "1937: THE DUTCH GET THEIR REVENGE ON BELGIUM",
+ "hook": [
+  211,
+  217
+ ],
+ "pieces": [
+  [
+   0,
+   8
+  ],
+  [
+   66,
+   80
+  ],
+  [
+   115,
+   125
+  ],
+  [
+   203,
+   223
+  ],
+  [
+   258,
+   275
+  ]
+ ],
+ "lines": [
+  [
+   0,
+   5.8,
+   "Rotterdam has its international football match again."
+  ],
+  [
+   6,
+   8,
+   "The prelude."
+  ],
+  [
+   115.2,
+   117,
+   "The game is about to begin!"
+  ],
+  [
+   209,
+   211,
+   "1–0."
+  ],
+  [
+   267,
+   271,
+   "The plucky Dutch side who avenged the defeat in Antwerp."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/12/53/1267039.1253481.WEEKNUMMER371-HRE00004220_2563720_2839600.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}

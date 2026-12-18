@@ -1,0 +1,80 @@
+{
+ "name": "62_1937_Feyenoord_Stadium_Opening",
+ "page": "soccer",
+ "kicker": "1937 · OPENING OF STADION FEIJENOORD, ROTTERDAM",
+ "title": "1937: THE DAY FEYENOORD'S NEW STADIUM OPENED",
+ "hook": [
+  182,
+  187.5
+ ],
+ "pieces": [
+  [
+   0,
+   8
+  ],
+  [
+   14,
+   19
+  ],
+  [
+   58,
+   66
+  ],
+  [
+   76,
+   87.5
+  ],
+  [
+   122,
+   132
+  ],
+  [
+   170,
+   190
+  ],
+  [
+   198,
+   211.5
+  ]
+ ],
+ "lines": [
+  [
+   0,
+   3.8,
+   "The festive opening of the Feyenoord stadium in Rotterdam."
+  ],
+  [
+   4,
+   7.8,
+   "At Feyenoord's old ground the flag is lowered, and the players carry it over to the new 'home'."
+  ],
+  [
+   58,
+   60,
+   "The flag arrives in the stadium."
+  ],
+  [
+   76,
+   78.5,
+   "The Mayor of Rotterdam, Mr P. Droogleever Fortuyn:"
+  ],
+  [
+   78.7,
+   86.9,
+   "\"May many in this stadium measure their strength fairly and enjoy good comradeship.\""
+  ],
+  [
+   122,
+   124,
+   "Opening ceremonies by the members of Feyenoord."
+  ],
+  [
+   170,
+   174,
+   "The Mayor kicks off… and the first football match in Stadion Feyenoord has begun."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/12/52/1265102.1252494.WEEKNUMMER371-HRE0001A3BA_2433800_2648440.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}
