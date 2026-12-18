@@ -1,0 +1,76 @@
+{
+ "name": "59_1937_Belgium_Netherlands_Antwerp",
+ "page": "soccer",
+ "kicker": "1937 · BELGIUM 2–1 NETHERLANDS",
+ "title": "1937: OFF TO ANTWERP, HOME WITH A 2–1 LOSS",
+ "hook": [
+  179.5,
+  185.5
+ ],
+ "pieces": [
+  [
+   0,
+   16
+  ],
+  [
+   36,
+   44
+  ],
+  [
+   79,
+   92
+  ],
+  [
+   112,
+   126
+  ],
+  [
+   178,
+   188
+  ],
+  [
+   206,
+   216.5
+  ]
+ ],
+ "lines": [
+  [
+   0,
+   3.6,
+   "The Netherlands' 57th football international, against the Belgians."
+  ],
+  [
+   4,
+   6,
+   "We lose 2–1 in the Antwerp stadium."
+  ],
+  [
+   6,
+   8,
+   "We're off to…"
+  ],
+  [
+   14,
+   16,
+   "…Antwerp."
+  ],
+  [
+   36,
+   43.5,
+   "The teams line up."
+  ],
+  [
+   112,
+   114,
+   "1–1."
+  ],
+  [
+   178,
+   179.6,
+   "2–1."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/12/54/1268121.1254054.WEEKNUMMER371-HRE0000DD6C_67320_284240.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}

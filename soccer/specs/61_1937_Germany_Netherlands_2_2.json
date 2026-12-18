@@ -1,0 +1,85 @@
+{
+ "name": "61_1937_Germany_Netherlands_2_2",
+ "page": "soccer",
+ "kicker": "1937 · GERMANY 2–2 NETHERLANDS",
+ "title": "1937: TWICE BEHIND IN GERMANY, TWICE LEVEL",
+ "hook": [
+  222.8,
+  229
+ ],
+ "pieces": [
+  [
+   0,
+   4
+  ],
+  [
+   6,
+   14
+  ],
+  [
+   20,
+   27.5
+  ],
+  [
+   90.5,
+   101.5
+  ],
+  [
+   151.5,
+   161
+  ],
+  [
+   193.5,
+   204
+  ],
+  [
+   220.5,
+   236
+  ]
+ ],
+ "lines": [
+  [
+   0,
+   4,
+   "The international match Germany v Netherlands in the Rheinstadion, Düsseldorf."
+  ],
+  [
+   6,
+   14,
+   "The teams come out."
+  ],
+  [
+   20,
+   27.5,
+   "The teams line up."
+  ],
+  [
+   91,
+   92.8,
+   "1–0."
+  ],
+  [
+   152,
+   153.8,
+   "1–1."
+  ],
+  [
+   194,
+   195.8,
+   "2–1."
+  ],
+  [
+   221,
+   222.8,
+   "2–2."
+  ],
+  [
+   227,
+   235.5,
+   "Honours shared: 2–2."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/12/53/1267681.1253821.WEEKNUMMER370-HRE00004222_882000_1121760.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}

@@ -670,7 +670,8 @@
    "page_url": "https://www.openbeelden.nl/media/1252490",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 13 uit 1937.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "62_1937_Feyenoord_Stadium_Opening"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_956432",
@@ -976,7 +977,8 @@
    "page_url": "https://www.openbeelden.nl/media/29985",
    "description": "Newsreels in which Dutch subjects of a certain week are presented.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "rejected",
+   "note": "duplicate of the 1937-03-22 Feyenoord stadium opening reel (used for 62_1937_Feyenoord_Stadium_Opening)"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1249334",
@@ -1276,7 +1278,8 @@
    "page_url": "https://www.openbeelden.nl/media/1254001",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 22 uit 1937.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "60_1937_Ajax_Champions_Feyenoord_0_2"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1153773",
@@ -1413,7 +1416,8 @@
    "page_url": "https://www.openbeelden.nl/media/1253817",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 6 uit 1937.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "61_1937_Germany_Netherlands_2_2"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1246456",
@@ -1470,7 +1474,8 @@
    "page_url": "https://www.openbeelden.nl/media/1253477",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 19 uit 1937.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "63_1937_Netherlands_Belgium_Revenge"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_786171",
@@ -1549,7 +1554,8 @@
    "page_url": "https://www.openbeelden.nl/media/1254050",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 15 uit 1937.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "short": "59_1937_Belgium_Netherlands_Antwerp"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_786590",
@@ -1638,7 +1644,8 @@
    "page_url": "https://www.openbeelden.nl/media/79601",
    "description": "Newsreels in which Dutch subjects of a certain week are presented.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "rejected",
+   "note": "duplicate (lower-res copy) of the 1937-05-03 Netherlands-Belgium reel (used for 63_1937_Netherlands_Belgium_Revenge)"
   },
   {
    "europeana_id": "/931/Culturalia_0b257518_ab80_4f8f_a300_9bfae9c9e300",
@@ -1906,7 +1913,8 @@
    "page_url": "https://www.openbeelden.nl/media/56171",
    "description": "The final match of the Dutch football championship in Rotterdam.  SHOTS: - The Feyenoord-Ajax match. Result 0-2; - Ajax captain Wim Anderiesen is carried off the field on his shoulders; - the Ajax team.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "rejected",
+   "note": "duplicate of the 1937-05-24 Ajax champions reel (used for 60_1937_Ajax_Champions_Feyenoord_0_2)"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_617642",

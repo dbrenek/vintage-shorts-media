@@ -1,0 +1,62 @@
+{
+ "name": "60_1937_Ajax_Champions_Feyenoord_0_2",
+ "page": "soccer",
+ "kicker": "1937 · AJAX BEAT FEYENOORD 2–0",
+ "title": "1937: AJAX, CHAMPIONS FOR THE UMPTEENTH TIME",
+ "hook": [
+  37,
+  43.5
+ ],
+ "pieces": [
+  [
+   0,
+   3
+  ],
+  [
+   11,
+   19
+  ],
+  [
+   26,
+   45
+  ],
+  [
+   48.5,
+   63.8
+  ],
+  [
+   64,
+   74.4
+  ]
+ ],
+ "lines": [
+  [
+   0,
+   3,
+   "Rotterdam's Feyenoord, in the red-and-white shirts, lose 2–0 to the Amsterdammers."
+  ],
+  [
+   31,
+   32.5,
+   "1–0."
+  ],
+  [
+   49,
+   50.5,
+   "2–0."
+  ],
+  [
+   55,
+   59.5,
+   "Captain Wim Anderiesen, our national centre-half, is carried off the field on their shoulders."
+  ],
+  [
+   64,
+   70,
+   "The plucky Ajax side, who have claimed the title 'Champions of the Netherlands' for the umpteenth time."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/12/54/1268026.1254005.WEEKNUMMER372-HRE0000421F_1358840_1433320.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}
