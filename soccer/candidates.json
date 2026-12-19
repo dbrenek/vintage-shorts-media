@@ -10,7 +10,7 @@
    "page_url": "https://www.openbeelden.nl/media/1196318",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 43 uit 1938.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused",
+   "status": "used",
    "note": "silent print (tape hiss only, no narration or music); render.py loudnorm turns the hiss into loud noise, so skipped for now; 2026-12-19: built with the hiss replaced by digital silence (silent Reel)"
   },
   {
@@ -532,7 +532,7 @@
    "page_url": "https://www.openbeelden.nl/media/1253218",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 49 uit 1937.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused",
+   "status": "used",
    "note": "very dark print, no narration, only a 2-0 score card visible; skipped for now"
   },
   {

@@ -1,0 +1,65 @@
+{
+ "name": "68_1937_Netherlands_Luxembourg_4_0",
+ "page": "soccer",
+ "kicker": "1937 · NETHERLANDS v LUXEMBOURG",
+ "title": "1937: LUXEMBOURG COULDN'T STOP THE DUTCH",
+ "hook": [
+  56,
+  61
+ ],
+ "pieces": [
+  [
+   2,
+   22
+  ],
+  [
+   48,
+   64
+  ],
+  [
+   70,
+   73
+  ],
+  [
+   80,
+   88
+  ],
+  [
+   150,
+   158
+  ],
+  [
+   176,
+   186
+  ],
+  [
+   194,
+   201
+  ]
+ ],
+ "lines": [
+  [
+   8,
+   12,
+   "The teams line up."
+  ],
+  [
+   86,
+   88,
+   "1–0."
+  ],
+  [
+   154,
+   156,
+   "2–0."
+  ],
+  [
+   182,
+   184,
+   "4–0."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/12/53/1266526.1253222.WEEKNUMMER374-HRE0000D103_1549000_1750000.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}
