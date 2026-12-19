@@ -1,0 +1,46 @@
+{
+ "name": "65_1939_Rotterdam_Beat_National_Team",
+ "page": "soccer",
+ "kicker": "1939 · ROTTERDAM 6–4 NETHERLANDS XI",
+ "title": "WHEN ROTTERDAM BEAT THE DUTCH NATIONAL TEAM",
+ "hook": [
+  15.5,
+  21
+ ],
+ "pieces": [
+  [
+   0,
+   70
+  ]
+ ],
+ "lines": [
+  [
+   0,
+   4.5,
+   "Rotterdam v the Dutch national XI, for the golden Independence Cup."
+  ],
+  [
+   17,
+   20.5,
+   "Chaos in the goalmouth!"
+  ],
+  [
+   22,
+   24,
+   "Men in uniform watch from the stands."
+  ],
+  [
+   42,
+   44,
+   "A packed house."
+  ],
+  [
+   62,
+   68,
+   "Final score: Rotterdam 6, national XI 4."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/11/93/1206448.1193069.WEEKNUMMER394-HRE0000D65F_697680_770320.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}

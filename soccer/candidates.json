@@ -11,7 +11,7 @@
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 43 uit 1938.",
    "provider": "Netherlands Institute for Sound & Vision",
    "status": "unused",
-   "note": "silent print (tape hiss only, no narration or music); render.py loudnorm turns the hiss into loud noise, so skipped for now"
+   "note": "silent print (tape hiss only, no narration or music); render.py loudnorm turns the hiss into loud noise, so skipped for now; 2026-12-19: built with the hiss replaced by digital silence (silent Reel)"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1185138",
@@ -67,8 +67,8 @@
    "page_url": "https://www.openbeelden.nl/media/1193275",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 9 uit 1939.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused",
-   "note": "silent print (tape hiss only, no narration or music); render.py loudnorm turns the hiss into loud noise, so skipped for now"
+   "status": "used",
+   "note": "silent print (tape hiss only, no narration or music); render.py loudnorm turns the hiss into loud noise, so skipped for now; 2026-12-19: built with the hiss replaced by digital silence (silent Reel)"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1185365",
@@ -283,8 +283,8 @@
    "page_url": "https://www.openbeelden.nl/media/1193723",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 17 uit 1939.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused",
-   "note": "silent print (tape hiss only, no narration or music); render.py loudnorm turns the hiss into loud noise, so skipped for now"
+   "status": "used",
+   "note": "silent print (tape hiss only, no narration or music); render.py loudnorm turns the hiss into loud noise, so skipped for now; 2026-12-19: built with the hiss replaced by digital silence (silent Reel)"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1251965",
@@ -567,8 +567,8 @@
    "page_url": "https://www.openbeelden.nl/media/1193065",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 46 uit 1939.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused",
-   "note": "silent print (tape hiss only, no narration or music); render.py loudnorm turns the hiss into loud noise, so skipped for now"
+   "status": "used",
+   "note": "silent print (tape hiss only, no narration or music); render.py loudnorm turns the hiss into loud noise, so skipped for now; 2026-12-19: built with the hiss replaced by digital silence (silent Reel)"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1195329",

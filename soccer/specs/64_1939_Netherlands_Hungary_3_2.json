@@ -1,0 +1,75 @@
+{
+ "name": "64_1939_Netherlands_Hungary_3_2",
+ "page": "soccer",
+ "kicker": "1939 · NETHERLANDS 3–2 HUNGARY",
+ "title": "THE DUTCH BEAT THE 1938 WORLD CUP FINALISTS",
+ "hook": [
+  79.5,
+  85
+ ],
+ "pieces": [
+  [
+   2,
+   19
+  ],
+  [
+   20,
+   30
+  ],
+  [
+   60,
+   68
+  ],
+  [
+   76,
+   88
+  ],
+  [
+   100,
+   104
+  ],
+  [
+   130,
+   140
+  ],
+  [
+   186,
+   198
+  ]
+ ],
+ "lines": [
+  [
+   4,
+   6,
+   "Dräger (DWS)"
+  ],
+  [
+   10,
+   12,
+   "Stam (VUC)"
+  ],
+  [
+   14,
+   17,
+   "Blomvliet (Ajax)"
+  ],
+  [
+   20,
+   24,
+   "The captains meet the referee."
+  ],
+  [
+   81,
+   84.5,
+   "In the net!"
+  ],
+  [
+   190,
+   197,
+   "Final score: Netherlands 3, Hungary 2."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/11/93/1206054.1193279.WEEKNUMMER390-HRE0000D8D3_2712000_2911000.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}

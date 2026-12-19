@@ -1,0 +1,75 @@
+{
+ "name": "66_1939_Netherlands_Belgium_Level_At_2_2",
+ "page": "soccer",
+ "kicker": "1939 · NETHERLANDS v BELGIUM",
+ "title": "THEY WERE LEVEL AT 2–2. THEN THIS HAPPENED",
+ "hook": [
+  203,
+  209
+ ],
+ "pieces": [
+  [
+   0,
+   4
+  ],
+  [
+   30,
+   37
+  ],
+  [
+   56,
+   66
+  ],
+  [
+   176,
+   192
+  ],
+  [
+   192,
+   210
+  ],
+  [
+   214,
+   222
+  ],
+  [
+   230,
+   237
+  ]
+ ],
+ "lines": [
+  [
+   0,
+   4,
+   "Before the match begins..."
+  ],
+  [
+   30,
+   33,
+   "The toss."
+  ],
+  [
+   184,
+   186,
+   "2–1."
+  ],
+  [
+   200,
+   202,
+   "2–2."
+  ],
+  [
+   216,
+   218.5,
+   "3–2."
+  ],
+  [
+   230,
+   236,
+   "The teams line up."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/11/93/1205208.1193727.WEEKNUMMER391-HRE0000E176_1082480_1319840.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}
