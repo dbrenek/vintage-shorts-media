@@ -647,7 +647,8 @@
    "page_url": "https://www.openbeelden.nl/media/1254099",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 6 uit 1937.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "note": "2026-12-20: built as 72_1937_Kick_Smit_Wedding_Gift"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1154379",
@@ -738,7 +739,8 @@
    "page_url": "https://www.openbeelden.nl/media/1250298",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 19 uit 1936.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "note": "2026-12-20: built as 73_1936_Belgium_Netherlands_1_1; silent print, hiss replaced by digital silence"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1249664",
@@ -760,7 +762,8 @@
    "page_url": "https://www.openbeelden.nl/media/1251979",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 24 uit 1936.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "rejected",
+   "note": "2026-12-20: mostly cycling, athletics and show-jumping; the football section is short and the teams are not identified"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1250889",
@@ -771,7 +774,8 @@
    "page_url": "https://www.openbeelden.nl/media/1250889",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 15 uit 1936.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "note": "2026-12-20: built as 70_1936_Belgian_Keeper_Thanks_Dutch_Fans"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1196760",
@@ -1314,7 +1318,8 @@
    "page_url": "https://www.openbeelden.nl/media/1251029",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 50 uit 1936.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "note": "2026-12-20: built as 71_1936_Netherlands_Hungary_0_1; silent print, hiss replaced by digital silence"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1254204",
@@ -1325,7 +1330,8 @@
    "page_url": "https://www.openbeelden.nl/media/1254204",
    "description": "Weekjournaal van Polygoon Hollands Nieuws van week 43 uit 1937.",
    "provider": "Netherlands Institute for Sound & Vision",
-   "status": "unused"
+   "status": "used",
+   "note": "2026-12-20: built as 69_1937_English_Pros_Test_The_Dutch; silent print, hiss replaced by digital silence"
   },
   {
    "europeana_id": "/2051906/data_euscreenXL_https___www_openbeelden_nl_media_1005717",

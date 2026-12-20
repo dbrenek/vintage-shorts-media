@@ -1,0 +1,49 @@
+{
+ "name": "71_1936_Netherlands_Hungary_0_1",
+ "page": "soccer",
+ "kicker": "1936 · NETHERLANDS 0–1 HUNGARY",
+ "title": "1936: THE ONE GOAL THAT BEAT THE DUTCH",
+ "hook": [
+  71.5,
+  75.1
+ ],
+ "pieces": [
+  [
+   1.5,
+   50
+  ],
+  [
+   54,
+   61.8
+  ],
+  [
+   63.6,
+   75.1
+  ]
+ ],
+ "lines": [
+  [
+   3,
+   8,
+   "December 1936. Spangen, Rotterdam."
+  ],
+  [
+   8.5,
+   14,
+   "The Dutch national side against Hungary."
+  ],
+  [
+   20,
+   25,
+   "Snow is still piled along the touchline."
+  ],
+  [
+   70,
+   75,
+   "One goal settled it: 0–1 to Hungary."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/12/51/1262567.1251033.WEEKNUMMER365-HRE000184B8_1663000_1739960.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}
