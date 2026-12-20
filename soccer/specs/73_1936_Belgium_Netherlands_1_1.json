@@ -1,0 +1,76 @@
+{
+ "name": "73_1936_Belgium_Netherlands_1_1",
+ "page": "soccer",
+ "kicker": "1936 · BELGIUM 1–1 NETHERLANDS",
+ "title": "1936: THE DUTCH SCORED FIRST IN BRUSSELS",
+ "hook": [
+  141,
+  146.8
+ ],
+ "pieces": [
+  [
+   2.2,
+   14.8
+  ],
+  [
+   29.3,
+   37.6
+  ],
+  [
+   47.5,
+   60.0
+  ],
+  [
+   74,
+   79.8
+  ],
+  [
+   136.6,
+   147.5
+  ],
+  [
+   216.6,
+   225.0
+  ]
+ ],
+ "lines": [
+  [
+   3,
+   9,
+   "May 1936: Brussels, in the rain."
+  ],
+  [
+   29.5,
+   36,
+   "A wreath at the Tomb of the Unknown Soldier."
+  ],
+  [
+   49,
+   55,
+   "25,000 fans head for the stadium."
+  ],
+  [
+   58.3,
+   60,
+   "The match is about to begin!"
+  ],
+  [
+   136.8,
+   139.7,
+   "The first Dutch goal."
+  ],
+  [
+   216.8,
+   218.8,
+   "The Belgians equalise."
+  ],
+  [
+   220,
+   224.5,
+   "It ends 1–1."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/12/50/1261065.1250302.WEEKNUMMER361-HRE000154F2_1484000_1709960.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}
