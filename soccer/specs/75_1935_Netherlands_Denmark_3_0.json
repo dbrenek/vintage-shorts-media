@@ -1,0 +1,70 @@
+{
+ "name": "75_1935_Netherlands_Denmark_3_0",
+ "page": "soccer",
+ "kicker": "1935 · NETHERLANDS 3–0 DENMARK",
+ "title": "1935: HUP HOLLAND! THREE PAST DENMARK",
+ "hook": [
+  152,
+  158
+ ],
+ "pieces": [
+  [
+   2,
+   14
+  ],
+  [
+   19.2,
+   26
+  ],
+  [
+   44,
+   56
+  ],
+  [
+   96,
+   108
+  ],
+  [
+   146,
+   161
+  ],
+  [
+   166,
+   177
+  ],
+  [
+   180,
+   183
+  ]
+ ],
+ "lines": [
+  [
+   2.3,
+   7.5,
+   "November 1935: out come the teams."
+  ],
+  [
+   8.5,
+   13.5,
+   "The Dutch line up."
+  ],
+  [
+   19.4,
+   21.8,
+   "Hup Holland!"
+  ],
+  [
+   159,
+   160.8,
+   "2–0."
+  ],
+  [
+   174,
+   175.8,
+   "3–0."
+  ]
+ ],
+ "src_url": "https://www.openbeelden.nl/files/12/47/1256698.1247891.WEEKNUMMER354-HRE00016AF1_58400_243640.mp4",
+ "credit": "Footage: Polygoon / Beeld en Geluid · Public Domain",
+ "crop": "696:576:12:0"
+}
