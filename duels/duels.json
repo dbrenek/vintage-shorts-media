@@ -1,0 +1,432 @@
+[
+ {
+  "id": "probert-domi",
+  "kind": "fighting",
+  "title": "THE HEAVYWEIGHTS",
+  "a": [
+   "Bob Probert",
+   "PROBERT",
+   "24"
+  ],
+  "b": [
+   "Tie Domi",
+   "DOMI",
+   "28"
+  ],
+  "rows": [
+   [
+    "PENALTY MINUTES",
+    "3,300",
+    "3,515"
+   ],
+   [
+    "GAMES",
+    "935",
+    "1,020"
+   ],
+   [
+    "GOALS",
+    "163",
+    "104"
+   ],
+   [
+    "BEST GOAL SEASON",
+    "29",
+    "15"
+   ]
+  ],
+  "script": "Bob Probert or Tie Domi. Who are you taking? <1a>Probert had thirty-three hundred penalty minutes. <1b>Domi had thirty-five hundred and fifteen. Games? <2a>Nine thirty-five for Probert, <2b>ten twenty for Domi. But could they score? <3a>Probert, a hundred and sixty-three goals. <3b>Domi, a hundred and four. <Q>So, one night, one fight. Who've you got?",
+  "q": [
+   "ONE NIGHT.",
+   "ONE FIGHT."
+  ],
+  "caption": "Probert or Domi? 🥊\n\nDomi spent more time in the box. Probert had the better hands.\n\nOne night, one fight. Who are you taking? 👇\n\n#TheBarnTapes #Probert #TieDomi #OldTimeHockey\n\nNHL regular season numbers."
+ },
+ {
+  "id": "howe-richard",
+  "kind": "scoring",
+  "title": "BATTLE OF THE NINES",
+  "a": [
+   "Gordie Howe",
+   "HOWE",
+   "9"
+  ],
+  "b": [
+   "Maurice Richard",
+   "RICHARD",
+   "9"
+  ],
+  "rows": [
+   [
+    "GOALS",
+    "801",
+    "544"
+   ],
+   [
+    "GAMES",
+    "1,767",
+    "978"
+   ],
+   [
+    "GOALS PER GAME",
+    "0.45",
+    "0.56"
+   ],
+   [
+    "STANLEY CUPS",
+    "4",
+    "8"
+   ]
+  ],
+  "script": "Gordie Howe or the Rocket. Both wore number nine. <1a>Howe scored eight hundred and one goals. <1b>Richard scored five forty-four. But look at the games. <2a>Howe played seventeen sixty-seven. <2b>The Rocket played nine seventy-eight. Goals per game? <3a>Howe, point four five. <3b>Richard, point five six. And the Cups. <4a>Four for Howe, <4b>eight for Richard. <Q>So, which number nine are you taking?",
+  "q": [
+   "ONE NUMBER NINE.",
+   "WHO IS IT?"
+  ],
+  "caption": "Howe or the Rocket? Both wore number nine. 🏒\n\nHowe scored more. The Rocket did it in about 800 fewer games.\n\nWhich number nine are you taking? 👇\n\n#TheBarnTapes #GordieHowe #RocketRichard #OldTimeHockey\n\nNHL regular season numbers."
+ },
+ {
+  "id": "schultz-williams",
+  "kind": "fighting",
+  "title": "KINGS OF THE BOX",
+  "a": [
+   "Dave Schultz",
+   "SCHULTZ",
+   "8"
+  ],
+  "b": [
+   "Tiger Williams",
+   "WILLIAMS",
+   "22"
+  ],
+  "rows": [
+   [
+    "PENALTY MINUTES",
+    "2,294",
+    "3,971"
+   ],
+   [
+    "GAMES",
+    "535",
+    "962"
+   ],
+   [
+    "PIM PER GAME",
+    "4.29",
+    "4.13"
+   ],
+   [
+    "GOALS",
+    "79",
+    "241"
+   ]
+  ],
+  "script": "Dave Schultz or Tiger Williams. Who ruled the penalty box? <1a>The Hammer had twenty-two ninety-four in penalty minutes. <1b>Tiger had nearly four thousand, the most in league history. But Schultz did his in <2a>five thirty-five games. <2b>Tiger needed nine sixty-two. Per game? <3a>Schultz, four point two nine. <3b>Tiger, four point one three. Goals? <4a>Seventy-nine for Schultz. <4b>Two forty-one for Tiger. <Q>So, who do you want on your bench?",
+  "q": [
+   "ONE TOUGH GUY.",
+   "WHO YOU GOT?"
+  ],
+  "caption": "Who ruled the penalty box, Schultz or Tiger Williams? 🥊\n\nNobody in NHL history has more penalty minutes than Tiger. Per game, the Hammer had him beat.\n\nWho do you want on your bench? 👇\n\n#TheBarnTapes #DaveSchultz #TigerWilliams #OldTimeHockey\n\nNHL regular season numbers."
+ },
+ {
+  "id": "bossy-lafleur",
+  "kind": "scoring",
+  "title": "PURE GOAL SCORERS",
+  "a": [
+   "Mike Bossy",
+   "BOSSY",
+   "22"
+  ],
+  "b": [
+   "Guy Lafleur",
+   "LAFLEUR",
+   "10"
+  ],
+  "rows": [
+   [
+    "GOALS",
+    "573",
+    "560"
+   ],
+   [
+    "GAMES",
+    "752",
+    "1,126"
+   ],
+   [
+    "GOALS PER GAME",
+    "0.76",
+    "0.50"
+   ],
+   [
+    "STANLEY CUPS",
+    "4",
+    "5"
+   ]
+  ],
+  "script": "Mike Bossy or Guy Lafleur. You need one goal. <1a>Bossy scored five seventy-three. <1b>Lafleur scored five sixty. But Bossy did it in <2a>seven fifty-two games. <2b>Lafleur played eleven twenty-six. Goals per game? <3a>Bossy, point seven six. <3b>Lafleur, point five zero. Then again, the Cups. <4a>Four for Bossy. <4b>Five for the Flower. <Q>So, who gets the puck?",
+  "q": [
+   "YOU NEED A GOAL.",
+   "WHO SHOOTS?"
+  ],
+  "caption": "You need one goal. Bossy or Lafleur? 🚨\n\nThey finished 13 goals apart. Bossy played 374 fewer games.\n\nWho gets the puck? 👇\n\n#TheBarnTapes #MikeBossy #GuyLafleur #OldTimeHockey\n\nNHL regular season numbers."
+ },
+ {
+  "id": "hunter-tocchet",
+  "kind": "fighting",
+  "title": "SCORE AND SCRAP",
+  "a": [
+   "Dale Hunter",
+   "HUNTER",
+   "32"
+  ],
+  "b": [
+   "Rick Tocchet",
+   "TOCCHET",
+   "22"
+  ],
+  "rows": [
+   [
+    "PENALTY MINUTES",
+    "3,565",
+    "2,972"
+   ],
+   [
+    "GOALS",
+    "323",
+    "440"
+   ],
+   [
+    "POINTS",
+    "1,020",
+    "952"
+   ],
+   [
+    "GAMES",
+    "1,407",
+    "1,144"
+   ]
+  ],
+  "script": "Dale Hunter or Rick Tocchet. They could beat you two ways. <1a>Hunter had thirty-five sixty-five in penalty minutes. <1b>Tocchet had twenty-nine seventy-two. Goals? <2a>Three twenty-three for Hunter. <2b>Four forty for Tocchet. But total points? <3a>Hunter, a thousand and twenty. <3b>Tocchet, nine fifty-two. <Q>So, who do you want in a playoff series?",
+  "q": [
+   "PLAYOFF SERIES.",
+   "WHO YOU GOT?"
+  ],
+  "caption": "Hunter or Tocchet? Both could score, and both would drop the gloves. 🥊\n\nWho do you want in a playoff series? 👇\n\n#TheBarnTapes #DaleHunter #RickTocchet #OldTimeHockey\n\nNHL regular season numbers."
+ },
+ {
+  "id": "hull-hull",
+  "kind": "scoring",
+  "title": "FATHER VS. SON",
+  "a": [
+   "Bobby Hull",
+   "B. HULL",
+   "9"
+  ],
+  "b": [
+   "Brett Hull",
+   "B. HULL",
+   "16"
+  ],
+  "rows": [
+   [
+    "GOALS",
+    "610",
+    "741"
+   ],
+   [
+    "GAMES",
+    "1,063",
+    "1,269"
+   ],
+   [
+    "GOALS PER GAME",
+    "0.57",
+    "0.58"
+   ],
+   [
+    "BEST GOAL SEASON",
+    "58",
+    "86"
+   ]
+  ],
+  "script": "Bobby Hull, or his son, Brett. Which one are you taking? <1a>Bobby scored six hundred and ten goals. <1b>Brett scored seven hundred and forty-one. Games? <2a>Bobby, ten sixty-three. <2b>Brett, twelve sixty-nine. Now, goals per game. <3a>Bobby, point five seven. <3b>Brett, point five eight. That's how close it is. Best season? <4a>Bobby had fifty-eight. <4b>Brett had eighty-six. <Q>So, who's the better Hull?",
+  "q": [
+   "ONE FAMILY.",
+   "WHICH HULL?"
+  ],
+  "caption": "Bobby or Brett? 🚨\n\nFather and son, and their goals per game are almost the same.\n\nWhich Hull are you taking? 👇\n\n#TheBarnTapes #BobbyHull #BrettHull #OldTimeHockey\n\nNHL regular season numbers."
+ },
+ {
+  "id": "clark-neely",
+  "kind": "fighting",
+  "title": "HANDS LIKE HAMMERS",
+  "a": [
+   "Wendel Clark",
+   "CLARK",
+   "17"
+  ],
+  "b": [
+   "Cam Neely",
+   "NEELY",
+   "8"
+  ],
+  "rows": [
+   [
+    "PENALTY MINUTES",
+    "1,690",
+    "1,241"
+   ],
+   [
+    "GOALS",
+    "330",
+    "395"
+   ],
+   [
+    "GAMES",
+    "793",
+    "726"
+   ],
+   [
+    "GOALS PER GAME",
+    "0.42",
+    "0.54"
+   ]
+  ],
+  "script": "Wendel Clark or Cam Neely. Big hits, big goals. <1a>Clark had sixteen ninety in penalty minutes. <1b>Neely had twelve forty-one. Goals? <2a>Three thirty for Clark. <2b>Three ninety-five for Neely. And neither one stayed healthy. <3a>Clark played seven ninety-three games. <3b>Neely played seven twenty-six. <Q>So, everybody's healthy. Who's on your wing?",
+  "q": [
+   "BOTH HEALTHY.",
+   "CLARK OR NEELY?"
+  ],
+  "caption": "Wendel Clark or Cam Neely? 💥\n\nInjuries cut into both careers. Say they're both healthy.\n\nWho's on your wing? 👇\n\n#TheBarnTapes #WendelClark #CamNeely #OldTimeHockey\n\nNHL regular season numbers."
+ },
+ {
+  "id": "orr-bourque",
+  "kind": "scoring",
+  "title": "BOSTON'S BLUE LINE",
+  "a": [
+   "Bobby Orr",
+   "ORR",
+   "4"
+  ],
+  "b": [
+   "Ray Bourque",
+   "BOURQUE",
+   "77"
+  ],
+  "rows": [
+   [
+    "POINTS",
+    "915",
+    "1,579"
+   ],
+   [
+    "GAMES",
+    "657",
+    "1,612"
+   ],
+   [
+    "POINTS PER GAME",
+    "1.39",
+    "0.98"
+   ],
+   [
+    "NORRIS TROPHIES",
+    "8",
+    "5"
+   ]
+  ],
+  "script": "Bobby Orr or Ray Bourque. Boston only gets one. <1a>Orr had nine hundred and fifteen points. <1b>Bourque had fifteen seventy-nine. But the knees gave Orr just <2a>six fifty-seven games. <2b>Bourque played sixteen twelve. Points per game? <3a>Orr, one point three nine. <3b>Bourque, point nine eight. Norris Trophies? <4a>Eight for Orr. <4b>Five for Bourque. <Q>So, four or seventy-seven?",
+  "q": [
+   "ONE DEFENSEMAN.",
+   "4 OR 77?"
+  ],
+  "caption": "Number 4 or number 77? 🐻\n\nBourque has the points. Orr has the pace, on bad knees.\n\nYou get one defenseman. Who is it? 👇\n\n#TheBarnTapes #BobbyOrr #RayBourque #OldTimeHockey\n\nNHL regular season numbers."
+ },
+ {
+  "id": "mcsorley-ray",
+  "kind": "fighting",
+  "title": "LATE-NIGHT TROUBLE",
+  "a": [
+   "Marty McSorley",
+   "McSORLEY",
+   "33"
+  ],
+  "b": [
+   "Rob Ray",
+   "RAY",
+   "32"
+  ],
+  "rows": [
+   [
+    "PENALTY MINUTES",
+    "3,381",
+    "3,207"
+   ],
+   [
+    "GAMES",
+    "961",
+    "900"
+   ],
+   [
+    "GOALS",
+    "108",
+    "41"
+   ],
+   [
+    "STANLEY CUPS",
+    "2",
+    "0"
+   ]
+  ],
+  "script": "Marty McSorley or Rob Ray. Gloves are off. <1a>McSorley had thirty-three eighty-one in penalty minutes. <1b>Ray had thirty-two oh seven. Games? <2a>Nine sixty-one for McSorley. <2b>Nine hundred for Ray. Goals? <3a>McSorley, a hundred and eight. <3b>Ray, forty-one. <Q>So, it's getting ugly out there. Who are you sending over the boards?",
+  "q": [
+   "GETTING UGLY.",
+   "WHO GOES OVER?"
+  ],
+  "caption": "It's getting ugly out there. McSorley or Rob Ray? 🥊\n\nMore than 6,500 penalty minutes between them.\n\nWho are you sending over the boards? 👇\n\n#TheBarnTapes #MartyMcSorley #RobRay #OldTimeHockey\n\nNHL regular season numbers."
+ },
+ {
+  "id": "esposito-dionne",
+  "kind": "scoring",
+  "title": "SEVEN HUNDRED CLUB",
+  "a": [
+   "Phil Esposito",
+   "ESPOSITO",
+   "7"
+  ],
+  "b": [
+   "Marcel Dionne",
+   "DIONNE",
+   "16"
+  ],
+  "rows": [
+   [
+    "GOALS",
+    "717",
+    "731"
+   ],
+   [
+    "POINTS",
+    "1,590",
+    "1,771"
+   ],
+   [
+    "POINTS PER GAME",
+    "1.24",
+    "1.31"
+   ],
+   [
+    "STANLEY CUPS",
+    "2",
+    "0"
+   ]
+  ],
+  "script": "Phil Esposito or Marcel Dionne. This one's closer than you think. <1a>Esposito had seven seventeen goals. <1b>Dionne had seven thirty-one. Points? <2a>Fifteen ninety for Esposito. <2b>Seventeen seventy-one for Dionne. Points per game? <3a>Esposito, one point two four. <3b>Dionne, one point three one. But the Cups? <4a>Two for Esposito. <4b>None for Dionne. <Q>So, who's your center?",
+  "q": [
+   "ONE CENTER.",
+   "WHO YOU GOT?"
+  ],
+  "caption": "Esposito or Dionne? 🚨\n\nDionne has more goals and more points. Espo has the Cups.\n\nWho's your center? 👇\n\n#TheBarnTapes #PhilEsposito #MarcelDionne #OldTimeHockey\n\nNHL regular season numbers."
+ }
+]

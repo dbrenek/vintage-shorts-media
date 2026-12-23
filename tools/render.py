@@ -67,6 +67,22 @@ def chunks(text, maxc=50):
     return out
 
 
+def fix_audio(src, out):
+    """Copy the picture, set loudness to about -14 LUFS with one fixed gain, encode at 256k."""
+    e = subprocess.run(["ffmpeg", "-hide_banner", "-i", src, "-vn", "-af",
+                        "loudnorm=I=-14:TP=-1.5:print_format=json", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    d = json.loads(e[e.rindex("{"):e.rindex("}") + 1])
+    if d["input_i"] == "-inf":
+        gain = 0.0
+    else:
+        gain = min(-14 - float(d["input_i"]), -1.5 - float(d["input_tp"]) + 3)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-map", "0:v", "-map", "0:a",
+                    "-af", f"volume={gain:.2f}dB,alimiter=limit=0.84:level=disabled:attack=5:release=80",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ar", "48000",
+                    "-movflags", "+faststart", out], check=True)
+
+
 def render(spec, src, out):
     st = STYLES[spec["page"]]
     if not os.path.exists(st["badge"]):
@@ -126,7 +142,7 @@ Dialogue: 0,{ts(0)},{ts(total)},Title,,0,0,0,,{{\\an2\\pos(540,{vy - 52})}}{spec
         inp += ["-ss", f"{a:.3f}", "-t", f"{d:.3f}", "-i", src]
         crop = f"crop={spec['crop']}," if spec.get("crop") else ""
         fc.append(f"[{i}:v]setpts=PTS-STARTPTS,{crop}fps=25,scale={W}:{vh}:flags=lanczos,setsar=1[v{i}]")
-        fc.append(f"[{i}:a]asetpts=PTS-STARTPTS,aresample=48000,afade=t=in:d=0.06,afade=t=out:st={d-0.08:.3f}:d=0.08[a{i}]")
+        fc.append(f"[{i}:a]asetpts=PTS-STARTPTS,aresample=48000:resampler=soxr,aformat=channel_layouts=stereo,afade=t=in:d=0.06,afade=t=out:st={d-0.08:.3f}:d=0.08[a{i}]")
     n = len(segs)
     fc.append("".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[vc][ac]")
     fc.append("[vc]split[fg][bgsrc]")
@@ -138,12 +154,16 @@ Dialogue: 0,{ts(0)},{ts(total)},Title,,0,0,0,,{{\\an2\\pos(540,{vy - 52})}}{spec
     fc.append(f"[{n}:v]scale=204:204,format=rgba[wm]")
     fc.append(f"[b1][wm]overlay=41:151[b2]")
     fc.append(f"[b2]subtitles={ap}:fontsdir={FONTS},scale=720:1280:flags=lanczos,format=yuv420p[v]")
-    fc.append("[ac]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")
+    # Sound: resample cleanly, then set the level with ONE fixed gain measured over the whole clip.
+    # The old single-pass loudnorm rode the volume as it went, which made the first seconds sound rough.
+    fc.append("[ac]anull[a]")
+    raw = out + ".raw.mov"
     cmd = ["ffmpeg", "-v", "error", "-y", *inp, "-i", st["badge"], "-filter_complex", ";".join(fc),
            "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "25",
-           "-maxrate", "1500k", "-bufsize", "3M", "-r", "25", "-c:a", "aac", "-b:a", "128k",
-           "-movflags", "+faststart", out]
+           "-maxrate", "1500k", "-bufsize", "3M", "-r", "25", "-c:a", "pcm_s24le", raw]
     subprocess.run(cmd, check=True)
+    fix_audio(raw, out)
+    os.remove(raw)
     os.remove(ap)
     print(f"built {out} {total:.1f}s {len(merged)} captions")
 
