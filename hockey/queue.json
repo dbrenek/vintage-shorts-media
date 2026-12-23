@@ -312,9 +312,11 @@
     },
     {
       "file": "hockey/videos/18_1990s_Jagr_Owns_3_and_1.mp4",
-      "posted": false,
+      "posted": true,
       "caption": "Jagr has two of the top three goals of the '90s on this list 🏒🔥\n\nNo. 3, then No. 1, back to back in one reel.\n\nWhich one is better? 👇\n\n#TheBarnTapes #Jagr #Penguins #90sHockey #OldTimeHockey\n\nFootage via Jesse Funk (YouTube).",
-      "slot": "goals"
+      "slot": "goals",
+      "post_id": "1476127178919043_122116490925564349",
+      "posted_at": "2026-12-23T15:54:48Z"
     },
     {
       "file": "hockey/videos/ahl_fight_16.mp4",
