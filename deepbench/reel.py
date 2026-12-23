@@ -15,6 +15,18 @@ def say(n):
     if n<1000: return ('a' if n//100==1 else ONES[n//100])+' hundred'+(' and '+say(n%100) if n%100 else '')
     return (ONES[n//1000])+' thousand'+((', ' if n%1000>99 else ' and ')+say(n%1000).replace('a hundred','one hundred') if n%1000 else '')
 cap=lambda s:s[0].upper()+s[1:]
+# Drew, 22 Dec 2026: two weeks of saying what Deep Bench is (through 5 Jan 2027 = day 15), then playful only.
+LAST_EXPLAIN=15
+EXPLAIN=["This is one of five free hockey games on Deep Bench. New puzzles every day, and no sign-up. Play at deep bench games dot com.",
+ "Deep Bench is a free hockey trivia site. Five games a day, from easy to brutal. Find it at deep bench games dot com.",
+ "It's from Deep Bench, where you can play five free hockey games a day, or start a league with your group chat. That's deep bench games dot com."]
+PLAY=["And no looking it up. We'll know.","Your dad probably knows this one. Ask him.","If you got him before the goals came up, go ahead and brag.",
+ "Wrong guesses are welcome. The worse, the better.","Somebody in the comments is about to argue about this one.","Be honest. Did you say it out loud?","If you had this card in your bike spokes, we're sorry."]
+def caption(n):
+    h=f"Back of the Card no. {n}. "
+    if n<=LAST_EXPLAIN: return h+"Who is he?\n\nLeave your guess in the comments. The answer opens tomorrow’s reel.\n\nDeep Bench is our free hockey trivia site: five new games every day, no sign-up. Play today’s card: https://deepbenchgames.com/#card/beer\n\n#TheBarnTapes #HockeyTrivia #NHL"
+    q=["Who is he? No looking it up.","Name him. Then ask your dad.","Who is he? Wrong answers are welcome too.","You know this one. Or you think you do."][n%4]
+    return h+q+"\n\nAnswer in tomorrow’s reel.\n\nhttps://deepbenchgames.com/#card/beer\n\n#TheBarnTapes #HockeyTrivia #NHL"
 FRESH='--fresh' in sys.argv
 if FRESH: sys.argv.remove('--fresh')
 def cards():
@@ -43,7 +55,8 @@ def script(n):
     a=f"{cap(say(t['seasons']))} seasons {where}. {cap(say(t['big']))} {'wins' if t['goalie'] else 'goals'}. In his best year, he "
     a+=f"won {say(t['best'])} games." if t['goalie'] else f"put up {say(t['best'])} points."
     if t['R'][-1][0]>=2017: a=a.replace('. In his best',' through twenty eighteen. In his best')
-    L+=[("Here's today's. " if y else "Here's today's card. ")+a,"So, who is he? Leave your guess in the comments. The answer comes tomorrow.","You can play today's card at deep bench games dot com."]
+    L+=[("Here's today's. " if y else "Here's today's card. ")+a,"So, who is he? Leave your guess in the comments. The answer comes tomorrow."]
+    L.append(EXPLAIN[n%len(EXPLAIN)] if n<=LAST_EXPLAIN else PLAY[n%len(PLAY)])
     s='\n\n'.join(L);json.dump(dict(n=n,script=s),open(f'{W}/{n}.json','w'));return s
 CSS='''@font-face{font-family:Z;src:url(Z)}@font-face{font-family:F;src:url(F)}
 *{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;background:#f7a85b;color:#121212;font-family:F;font-weight:600;overflow:hidden;position:relative}
@@ -73,7 +86,7 @@ JS='''(t,T)=>{const $=i=>document.getElementById(i),E=x=>{x=Math.max(0,Math.min(
 if(y){y.style.transform=`translateX(${-1150*q}px)`}$('h').style.transform=$('c').style.transform=`translateX(${1150*(1-q)}px)`;
 const R=[...document.querySelectorAll('tbody tr')],a=T.seas,b=T.goals-.1;R.forEach((r,i)=>{const s=a+(b-a)*i/R.length;r.style.opacity=t>=s?1:0;r.className=t>=T.best&&t<T.who&&+r.dataset.y==T.by?'hi':''});
 const F=[...document.querySelectorAll('tfoot td')];F.forEach((c,i)=>{c.style.opacity=t>=T.goals?1:0;c.className=i==T.col&&t>=T.goals&&t<T.best?'hi':''});
-const B=$('b'),n=$('n');let s='',k='';if(t>=T.who&&t<T.who+T.pre+3){s='Who is he?';const c=t-(T.who+T.pre);k=c<0?'3':String(3-Math.min(2,Math.floor(c)))}else if(t>=T.site){s='deepbenchgames.com<br><small>Play today’s card free</small>'}else if(t>=T.who+T.pre+3){s='Comment your guess<br><small>Answer in tomorrow’s reel</small>'}
+const B=$('b'),n=$('n');let s='',k='';if(t>=T.who&&t<T.who+T.pre+3){s='Who is he?';const c=t-(T.who+T.pre);k=c<0?'3':String(3-Math.min(2,Math.floor(c)))}else if(t>=T.site){s=(T.ad?'deepbenchgames.com':'Comment your guess')+'<br><small>'+(T.ad?'Five free hockey games a day':'Answer in tomorrow’s reel')+'</small>'}else if(t>=T.who+T.pre+3){s='Comment your guess<br><small>Answer in tomorrow’s reel</small>'}
 B.style.display=s?'flex':'none';if($('bt').innerHTML!=s)$('bt').innerHTML=s;n.textContent=k;n.style.display=k?'grid':'none';
 return [Math.round(q*200),R.filter(r=>r.style.opacity==1).length,F[0].style.opacity,[...document.querySelectorAll('tr,td')].map((e,i)=>e.classList.contains('hi')?i:'').join(''),s,k].join('|')}'''
 def fonts():
@@ -90,9 +103,9 @@ def build(n,voice,words,out,music=None):
         q=[N(x) for x in seq.split()];i=next(i for i in range(len(S)) if S[i]['start']>=frm and [N(w['text']) for w in S[i:i+len(q)]]==q);return S[i]['start'],S[i+len(q)-1]['end']
     LEAD,GAP=.25,3.0
     seas=at(f"{say(t['seasons'])} seasons")[0];goals=[w for w in S if N(w['text'])==('wins' if t['goalie'] else 'goals') and w['start']>seas][0]
-    gi=at(say(t['big']).replace(',',''),seas)[0];best=at('in his best year')[0];w0,w1=at('who is he');cut=w1+.32;site=at('you can play')[0]
+    gi=at(say(t['big']).replace(',',''),seas)[0];best=at('in his best year')[0];w0,w1=at('who is he');cut=w1+.32;site=at(' '.join((EXPLAIN[n%len(EXPLAIN)] if n<=LAST_EXPLAIN else PLAY[n%len(PLAY)]).split()[:4]),w1)[0];ad=n<=LAST_EXPLAIN
     L=lambda x:x+LEAD
-    T=dict(y=bool(y),flip=L(S[[N(w['text']) for w in S].index('heres')]['start'])-.35 if y else 0,seas=L(seas),goals=L(gi),best=L(best),by=t['by'],who=L(w0)-.1,pre=L(cut)-(L(w0)-.1),site=L(site)+GAP,col=2 if t['goalie'] else 2)
+    T=dict(y=bool(y),flip=L(S[[N(w['text']) for w in S].index('heres')]['start'])-.35 if y else 0,seas=L(seas),goals=L(gi),best=L(best),by=t['by'],who=L(w0)-.1,pre=L(cut)-(L(w0)-.1),site=L(site)+GAP,ad=ad,col=2 if t['goalie'] else 2)
     end=L(S[-1]['end'])+GAP+1.0;fps=30;tmp=f'{W}/{n}_v.mp4';Z,F=fonts()
     ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','image2pipe','-r',str(fps),'-c:v','png','-i','-','-c:v','libx264','-preset','medium','-crf','17','-pix_fmt','yuv420p','-r',str(fps),tmp],stdin=subprocess.PIPE)
     with sync_playwright() as p:
@@ -120,5 +133,6 @@ def loud(raw,vid,out):
     gain=min(-14-float(d['input_i']),-1.5-float(d['input_tp'])+3)
     subprocess.run(['ffmpeg','-v','error','-y','-i',vid,'-i',raw,'-af',f'volume={gain:.2f}dB,alimiter=limit=0.84:level=disabled:attack=5:release=80','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','256k','-ar','48000','-movflags','+faststart',out],check=True)
 if __name__=='__main__':
-    if sys.argv[1]=='script': print(script(int(sys.argv[2])))
+    if sys.argv[1]=='caption': print(caption(int(sys.argv[2])))
+    elif sys.argv[1]=='script': print(script(int(sys.argv[2])))
     else: build(int(sys.argv[2]),*sys.argv[3:])
