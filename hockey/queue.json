@@ -376,9 +376,11 @@
     },
     {
       "file": "hockey/videos/duel_howe_richard.mp4",
-      "posted": false,
+      "posted": true,
       "caption": "Howe or the Rocket? Both wore number nine. 🏒\n\nHowe scored more. The Rocket did it in about 800 fewer games.\n\nWhich number nine are you taking? 👇\n\n#TheBarnTapes #GordieHowe #RocketRichard #OldTimeHockey\n\nNHL regular season numbers.",
-      "slot": "goals"
+      "slot": "goals",
+      "post_id": "1476127178919043_122116851459564349",
+      "posted_at": "2026-12-24T15:55:14Z"
     },
     {
       "file": "hockey/videos/duel_orr_bourque.mp4",
