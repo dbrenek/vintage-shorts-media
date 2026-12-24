@@ -416,9 +416,11 @@
     },
     {
       "file": "hockey/videos/beer_league_short_06.mp4",
-      "posted": false,
+      "posted": true,
       "caption": "He hit the waterline 😂🍺\n\nSome beer league shots just hit different.\n\nTag the guy who shoots like this 👇\n\n#TheBarnTapes #BeerLeague #BeerLeagueHockey #HockeyFights #Hockey\n\nFootage via Delta Highlights (YouTube).",
-      "slot": "legends"
+      "slot": "legends",
+      "post_id": "1476127178919043_122116912641564349",
+      "posted_at": "2026-12-24T18:52:56Z"
     },
     {
       "file": "hockey/videos/duel_schultz_williams.mp4",
