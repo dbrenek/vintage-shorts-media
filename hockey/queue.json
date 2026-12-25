@@ -426,9 +426,11 @@
     },
     {
       "file": "hockey/videos/duel_schultz_williams.mp4",
-      "posted": false,
+      "posted": true,
       "caption": "Who ruled the penalty box, Schultz or Tiger Williams? 🥊\n\nNobody in NHL history has more penalty minutes than Tiger. Per game, the Hammer had him beat.\n\nWho do you want on your bench? 👇\n\n#TheBarnTapes #DaveSchultz #TigerWilliams #OldTimeHockey\n\nNHL regular season numbers.",
-      "slot": "legends"
+      "slot": "legends",
+      "post_id": "1476127178919043_122117260005564349",
+      "posted_at": "2026-12-25T18:53:00Z"
     },
     {
       "file": "hockey/videos/beer_league_short_07.mp4",
