@@ -384,9 +384,11 @@
     },
     {
       "file": "hockey/videos/duel_orr_bourque.mp4",
-      "posted": false,
+      "posted": true,
       "caption": "Number 4 or number 77? 🐻\n\nBourque has the points. Orr has the pace, on bad knees.\n\nYou get one defenseman. Who is it? 👇\n\n#TheBarnTapes #BobbyOrr #RayBourque #OldTimeHockey\n\nNHL regular season numbers.",
-      "slot": "goals"
+      "slot": "goals",
+      "post_id": "1476127178919043_122117215815564349",
+      "posted_at": "2026-12-25T15:52:57Z"
     },
     {
       "file": "hockey/videos/duel_bossy_lafleur.mp4",
