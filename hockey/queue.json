@@ -436,9 +436,11 @@
     },
     {
       "file": "hockey/videos/beer_league_short_07.mp4",
-      "posted": false,
+      "posted": true,
       "caption": "This beer league game ended up in a massive pileup 🍺💥\n\nEverybody wanted in on this one.\n\nWould you have stayed on the bench? 👇\n\n#TheBarnTapes #BeerLeague #BeerLeagueHockey #HockeyFights #Hockey\n\nFootage via Delta Highlights (YouTube).",
-      "slot": "legends"
+      "slot": "legends",
+      "post_id": "1476127178919043_122117582829564349",
+      "posted_at": "2026-12-26T18:52:55Z"
     },
     {
       "file": "hockey/videos/duel_hunter_tocchet.mp4",
