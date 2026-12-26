@@ -392,9 +392,11 @@
     },
     {
       "file": "hockey/videos/duel_bossy_lafleur.mp4",
-      "posted": false,
+      "posted": true,
       "caption": "You need one goal. Bossy or Lafleur? 🚨\n\nThey finished 13 goals apart. Bossy played 374 fewer games.\n\nWho gets the puck? 👇\n\n#TheBarnTapes #MikeBossy #GuyLafleur #OldTimeHockey\n\nNHL regular season numbers.",
-      "slot": "goals"
+      "slot": "goals",
+      "post_id": "1476127178919043_122117532663564349",
+      "posted_at": "2026-12-26T15:53:00Z"
     },
     {
       "file": "hockey/videos/duel_hull_hull.mp4",
