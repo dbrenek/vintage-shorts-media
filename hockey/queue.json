@@ -400,9 +400,11 @@
     },
     {
       "file": "hockey/videos/duel_hull_hull.mp4",
-      "posted": false,
+      "posted": true,
       "caption": "Bobby or Brett? 🚨\n\nFather and son, and their goals per game are almost the same.\n\nWhich Hull are you taking? 👇\n\n#TheBarnTapes #BobbyHull #BrettHull #OldTimeHockey\n\nNHL regular season numbers.",
-      "slot": "goals"
+      "slot": "goals",
+      "post_id": "1476127178919043_122117871015564349",
+      "posted_at": "2026-12-27T15:52:54Z"
     },
     {
       "file": "hockey/videos/duel_esposito_dionne.mp4",
