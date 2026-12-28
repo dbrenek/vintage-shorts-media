@@ -456,9 +456,11 @@
     },
     {
       "file": "hockey/videos/beer_league_short_08.mp4",
-      "posted": false,
+      "posted": true,
       "caption": "The beer league ref has to bear-hug a player 🍺🤼\n\nRoller beer league, and the ref is doing all the work.\n\nToughest job in beer league: the ref. Agree? 👇\n\n#TheBarnTapes #BeerLeague #BeerLeagueHockey #HockeyFights #Hockey\n\nFootage via Delta Highlights (YouTube).",
-      "slot": "legends"
+      "slot": "legends",
+      "post_id": "1476127178919043_122118257445564349",
+      "posted_at": "2026-12-28T18:54:33Z"
     },
     {
       "file": "hockey/videos/duel_clark_neely.mp4",
