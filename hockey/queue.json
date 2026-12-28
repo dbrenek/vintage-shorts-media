@@ -408,9 +408,11 @@
     },
     {
       "file": "hockey/videos/duel_esposito_dionne.mp4",
-      "posted": false,
+      "posted": true,
       "caption": "Esposito or Dionne? 🚨\n\nDionne has more goals and more points. Espo has the Cups.\n\nWho's your center? 👇\n\n#TheBarnTapes #PhilEsposito #MarcelDionne #OldTimeHockey\n\nNHL regular season numbers.",
-      "slot": "goals"
+      "slot": "goals",
+      "post_id": "1476127178919043_122118214575564349",
+      "posted_at": "2026-12-28T15:53:20Z"
     },
     {
       "file": "hockey/videos/duel_probert_domi.mp4",
