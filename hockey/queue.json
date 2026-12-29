@@ -464,15 +464,19 @@
     },
     {
       "file": "hockey/videos/duel_clark_neely.mp4",
-      "posted": false,
+      "posted": true,
       "caption": "Wendel Clark or Cam Neely? 💥\n\nInjuries cut into both careers. Say they're both healthy.\n\nWho's on your wing? 👇\n\n#TheBarnTapes #WendelClark #CamNeely #OldTimeHockey\n\nNHL regular season numbers.",
-      "slot": "legends"
+      "slot": "legends",
+      "post_id": "1476127178919043_122118649815564349",
+      "posted_at": "2026-12-29T20:15:30Z"
     },
     {
       "file": "hockey/videos/duel_mcsorley_ray.mp4",
-      "posted": false,
+      "posted": true,
       "caption": "It's getting ugly out there. McSorley or Rob Ray? 🥊\n\nMore than 6,500 penalty minutes between them.\n\nWho are you sending over the boards? 👇\n\n#TheBarnTapes #MartyMcSorley #RobRay #OldTimeHockey\n\nNHL regular season numbers.",
-      "slot": "legends"
+      "slot": "legends",
+      "post_id": "1476127178919043_122118656913564349",
+      "posted_at": "2026-12-29T20:48:05Z"
     }
   ]
 }
